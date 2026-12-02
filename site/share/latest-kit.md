@@ -1,9 +1,9 @@
-# Weekly share kit — 2026 Week 12
+# Weekly share kit — 2026 Week 13
 
 Generated automatically. Paste as-is; nothing here needs rewriting.
 
-Image to attach: https://superpowerrankings.com/share/og/2026-week-12.png
-Page to link:    https://superpowerrankings.com/2026/week-12/
+Image to attach: https://superpowerrankings.com/share/og/2026-week-13.png
+Page to link:    https://superpowerrankings.com/2026/week-13/
 
 ---
 
@@ -11,32 +11,31 @@ Page to link:    https://superpowerrankings.com/2026/week-12/
 
 **Title**
 
-[OC] 2026 Week 12 NFL Power Rankings — every major outlet averaged into one board
+[OC] 2026 Week 13 NFL Power Rankings — every major outlet averaged into one board
 
 **Body**
 
 I average every major NFL power ranking into one consensus board —
 ESPN, NFL.com, CBS Sports, Sharp Football Analysis, Bleacher Report this week. Full table with each outlet's rank for all 32:
-https://superpowerrankings.com/2026/week-12/
+https://superpowerrankings.com/2026/week-13/
 
 Top 10:
 
-1. San Francisco 49ers — 1.20 (▲1)
-2. Buffalo Bills — 1.80 (▼1)
-3. Chicago Bears — 4.20 (▲1)
-4. Kansas City Chiefs — 4.40 (▲3)
-5. Denver Broncos — 4.40 (▲1)
-6. Jacksonville Jaguars — 5.60 (▼3)
-7. Detroit Lions — 6.80 (▲2)
-8. Minnesota Vikings — 8.40
-9. Cincinnati Bengals — 8.80 (▼4)
-10. Seattle Seahawks — 10.20
+1. San Francisco 49ers — 1.20
+2. Buffalo Bills — 1.80
+3. Chicago Bears — 3.40
+4. Kansas City Chiefs — 4.20
+5. Jacksonville Jaguars — 5.60 (▲1)
+6. Detroit Lions — 6.60 (▲1)
+7. Denver Broncos — 7.40 (▼2)
+8. Cincinnati Bengals — 7.60 (▲1)
+9. Minnesota Vikings — 8.60 (▼1)
+10. Los Angeles Rams — 10.20 (▲1)
 
 What stood out:
 
-- **Pittsburgh Steelers** — NFL.com has them at #21, 6 spots lower than the consensus #15.
-- **New England Patriots** — NFL.com has them at #27, 6 spots lower than the consensus #21.
-- **Cleveland Browns** — #14 in the consensus but #22 at the book (+15000); the media is the believer.
+- **New York Jets** — #24 in the consensus but #30 at the book (+100000); the media is the believer.
+- **Los Angeles Chargers** — #32 in the consensus but #26 at the book (+100000); the market is the believer.
 
 The whole archive is free JSON if anyone wants to play with it: https://superpowerrankings.com/api/
 
@@ -44,17 +43,17 @@ The whole archive is free JSON if anyone wants to play with it: https://superpow
 
 ## X / Bluesky
 
-2026 Week 12 NFL power rankings — 5 outlets averaged into one board.
+2026 Week 13 NFL power rankings — 5 outlets averaged into one board.
 
-Pittsburgh Steelers — NFL.com has them at #21, 6 spots lower than the consensus #15.
+New York Jets — #24 in the consensus but #30 at the book (+100000); the media is the believer.
 
-Full 32: https://superpowerrankings.com/2026/week-12/
+Full 32: https://superpowerrankings.com/2026/week-13/
 
 ---
 
 ## One-line version, for a group chat
 
-2026 Week 12 consensus rankings, 5 outlets averaged: https://superpowerrankings.com/2026/week-12/
+2026 Week 13 consensus rankings, 5 outlets averaged: https://superpowerrankings.com/2026/week-13/
 
 ---
 
