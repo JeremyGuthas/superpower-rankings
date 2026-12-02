@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T13:23:01+00:00",
+  "generated": "2026-12-02T15:56:12+00:00",
   "default_season": 2026,
   "seasons": [
     {
@@ -54,7 +54,7 @@
         {
           "week": 13,
           "label": "Week 13",
-          "sources": 5
+          "sources": 6
         }
       ]
     },
