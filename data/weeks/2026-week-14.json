@@ -3,7 +3,7 @@
   "week": 14,
   "label": "Week 14",
   "games_through": 13,
-  "generated": "2026-12-09T01:31:45+00:00",
+  "generated": "2026-12-09T04:32:16+00:00",
   "sources": [
     {
       "id": "espn",
@@ -13,7 +13,7 @@
       "author": "NFL Nation",
       "published": "2026-12-09T01:13:45Z",
       "strategy": "headings",
-      "fetched": "2026-12-09T01:31:32Z"
+      "fetched": "2026-12-09T04:32:00Z"
     },
     {
       "id": "nfl",
@@ -23,7 +23,7 @@
       "author": "Nick Shook",
       "published": "2026-12-08T16:40:06.868Z",
       "strategy": "rank-label",
-      "fetched": "2026-12-09T01:31:35Z"
+      "fetched": "2026-12-09T04:32:03Z"
     },
     {
       "id": "cbs",
@@ -33,7 +33,7 @@
       "author": "Pete Prisco",
       "published": "2026-12-08T09:59:23+00:00",
       "strategy": "split-lines",
-      "fetched": "2026-12-09T01:31:35Z"
+      "fetched": "2026-12-09T04:32:03Z"
     },
     {
       "id": "sharpfootball",
@@ -43,7 +43,7 @@
       "author": "Raymond Summerlin",
       "published": "2026-12-08T09:00:01-05:00",
       "strategy": "headings",
-      "fetched": "2026-12-09T01:31:36Z"
+      "fetched": "2026-12-09T04:32:04Z"
     },
     {
       "id": "yahoo",
@@ -53,7 +53,7 @@
       "author": "RJ Ochoa",
       "published": "2026-12-08T23:00:00Z",
       "strategy": "numbered-lines",
-      "fetched": "2026-12-09T01:31:41Z"
+      "fetched": "2026-12-09T04:32:10Z"
     },
     {
       "id": "bleacherreport",
@@ -63,7 +63,7 @@
       "author": "Gary Davenport",
       "published": "2026-12-07T18:32:35.000Z",
       "strategy": "headings",
-      "fetched": "2026-12-09T01:31:45Z"
+      "fetched": "2026-12-09T04:32:16Z"
     }
   ],
   "failed_sources": [
