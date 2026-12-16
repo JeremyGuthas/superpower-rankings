@@ -1,9 +1,9 @@
-# Weekly share kit — 2026 Week 14
+# Weekly share kit — 2026 Week 15
 
 Generated automatically. Paste as-is; nothing here needs rewriting.
 
-Image to attach: https://superpowerrankings.com/share/og/2026-week-14.png
-Page to link:    https://superpowerrankings.com/2026/week-14/
+Image to attach: https://superpowerrankings.com/share/og/2026-week-15.png
+Page to link:    https://superpowerrankings.com/2026/week-15/
 
 ---
 
@@ -11,33 +11,32 @@ Page to link:    https://superpowerrankings.com/2026/week-14/
 
 **Title**
 
-[OC] 2026 Week 14 NFL Power Rankings — every major outlet averaged into one board
+[OC] 2026 Week 15 NFL Power Rankings — every major outlet averaged into one board
 
 **Body**
 
 I average every major NFL power ranking into one consensus board —
-ESPN, NFL.com, CBS Sports, Sharp Football Analysis, Yahoo Sports, Bleacher Report this week. Full table with each outlet's rank for all 32:
-https://superpowerrankings.com/2026/week-14/
+ESPN, NFL.com, CBS Sports, Sharp Football Analysis, Bleacher Report this week. Full table with each outlet's rank for all 32:
+https://superpowerrankings.com/2026/week-15/
 
 Top 10:
 
 1. San Francisco 49ers — 1.00
-2. Chicago Bears — 2.00 (▲1)
-3. Buffalo Bills — 3.67 (▼1)
-4. Kansas City Chiefs — 4.67
-5. Detroit Lions — 5.17 (▲1)
-6. Denver Broncos — 6.17 (▲2)
-7. Minnesota Vikings — 6.33 (▲2)
-8. Jacksonville Jaguars — 7.33 (▼3)
-9. Seattle Seahawks — 9.83 (▲1)
-10. Cincinnati Bengals — 10.17 (▼3)
+2. Chicago Bears — 2.40
+3. Buffalo Bills — 2.60
+4. Detroit Lions — 4.60 (▲1)
+5. Minnesota Vikings — 6.00 (▲2)
+6. Denver Broncos — 6.40
+7. Jacksonville Jaguars — 7.40 (▲1)
+8. Cincinnati Bengals — 8.20 (▲2)
+9. Kansas City Chiefs — 8.20 (▼5)
+10. Seattle Seahawks — 8.60 (▼1)
 
 What stood out:
 
-- **Indianapolis Colts** — NFL.com has them at #22, 8 spots higher than the consensus #30.
-- **Washington Commanders** — NFL.com has them at #26, 6 spots lower than the consensus #20.
-- **Las Vegas Raiders** — #19 in the consensus but #25 at the book (+100000); the media is the believer.
-- **Indianapolis Colts** — #30 in the consensus but #24 at the book (+100000); the market is the believer.
+- **Tennessee Titans** — NFL.com has them at #24, 7 spots higher than the consensus #31.
+- **Dallas Cowboys** — NFL.com has them at #27, 6 spots lower than the consensus #21.
+- **Cleveland Browns** — #11 in the consensus but #17 at the book (+10000); the media is the believer.
 
 The whole archive is free JSON if anyone wants to play with it: https://superpowerrankings.com/api/
 
@@ -45,17 +44,17 @@ The whole archive is free JSON if anyone wants to play with it: https://superpow
 
 ## X / Bluesky
 
-2026 Week 14 NFL power rankings — 6 outlets averaged into one board.
+2026 Week 15 NFL power rankings — 5 outlets averaged into one board.
 
-Indianapolis Colts — NFL.com has them at #22, 8 spots higher than the consensus #30.
+Tennessee Titans — NFL.com has them at #24, 7 spots higher than the consensus #31.
 
-Full 32: https://superpowerrankings.com/2026/week-14/
+Full 32: https://superpowerrankings.com/2026/week-15/
 
 ---
 
 ## One-line version, for a group chat
 
-2026 Week 14 consensus rankings, 6 outlets averaged: https://superpowerrankings.com/2026/week-14/
+2026 Week 15 consensus rankings, 5 outlets averaged: https://superpowerrankings.com/2026/week-15/
 
 ---
 
