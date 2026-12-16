@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated": "2026-12-16T07:34:09+00:00",
+  "generated": "2026-12-16T09:06:38+00:00",
   "teams": [
     {
       "abbr": "ARI",
@@ -23371,7 +23371,7 @@
       "week": 15,
       "label": "Week 15",
       "games_through": 14,
-      "generated": "2026-12-16T07:34:09+00:00",
+      "generated": "2026-12-16T09:06:38+00:00",
       "sources": [
         {
           "id": "espn",
@@ -23381,7 +23381,7 @@
           "author": "NFL Nation",
           "published": "2026-12-15T16:43:24Z",
           "strategy": "headings",
-          "fetched": "2026-12-16T07:33:58Z"
+          "fetched": "2026-12-16T09:06:26Z"
         },
         {
           "id": "nfl",
@@ -23391,7 +23391,7 @@
           "author": "Nick Shook",
           "published": "2026-12-15T15:55:43.083Z",
           "strategy": "rank-label",
-          "fetched": "2026-12-16T07:34:01Z"
+          "fetched": "2026-12-16T09:06:29Z"
         },
         {
           "id": "cbs",
@@ -23401,7 +23401,7 @@
           "author": "Pete Prisco",
           "published": "2026-12-15T09:00:48+00:00",
           "strategy": "split-lines",
-          "fetched": "2026-12-16T07:34:01Z"
+          "fetched": "2026-12-16T09:06:30Z"
         },
         {
           "id": "sharpfootball",
@@ -23411,7 +23411,7 @@
           "author": "Raymond Summerlin",
           "published": "2026-12-15T11:30:01-05:00",
           "strategy": "headings",
-          "fetched": "2026-12-16T07:34:01Z"
+          "fetched": "2026-12-16T09:06:30Z"
         },
         {
           "id": "bleacherreport",
@@ -23421,7 +23421,7 @@
           "author": "Gary Davenport",
           "published": "2026-12-14T18:09:34.000Z",
           "strategy": "headings",
-          "fetched": "2026-12-16T07:34:09Z"
+          "fetched": "2026-12-16T09:06:38Z"
         }
       ],
       "failed_sources": [
