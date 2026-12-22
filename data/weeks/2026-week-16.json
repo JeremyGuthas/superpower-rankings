@@ -1,0 +1,1396 @@
+{
+  "season": 2026,
+  "week": 16,
+  "label": "Week 16",
+  "games_through": 15,
+  "generated": "2026-12-22T21:10:30+00:00",
+  "sources": [
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats",
+      "title": "2026 NFL Power Rankings: How 32 teams stack up for Week 15",
+      "author": "NFL Nation",
+      "published": "2026-12-15T16:43:24Z",
+      "strategy": "headings",
+      "fetched": "2026-12-22T21:10:20Z"
+    },
+    {
+      "id": "nfl",
+      "name": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-power-rankings-week-16-2026-nfl-season",
+      "title": "NFL Power Rankings, Week 16: Panthers, Giants enter top 10; Steelers in free fall",
+      "author": "Nick Shook",
+      "published": "2026-12-22T15:45:45.161Z",
+      "strategy": "rank-label",
+      "fetched": "2026-12-22T21:10:23Z"
+    },
+    {
+      "id": "cbs",
+      "name": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/powerrankings/",
+      "title": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense - CBS Sports",
+      "author": "Pete Prisco",
+      "published": "2026-12-22T09:00:00+00:00",
+      "strategy": "split-lines",
+      "fetched": "2026-12-22T21:10:23Z"
+    },
+    {
+      "id": "sharpfootball",
+      "name": "Sharp Football Analysis",
+      "url": "https://www.sharpfootballanalysis.com/analysis/nfl-power-rankings/",
+      "title": "NFL Power Rankings, Week 16 2026: All 32 Teams, Updated Weekly",
+      "author": "Raymond Summerlin",
+      "published": "2026-12-22T10:15:01-05:00",
+      "strategy": "headings",
+      "fetched": "2026-12-22T21:10:23Z"
+    },
+    {
+      "id": "bleacherreport",
+      "name": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25547827-br-experts-week-16-nfl-power-rankings",
+      "title": "B/R Experts Week 16 NFL Power Rankings",
+      "author": "Gary Davenport",
+      "published": "2026-12-21T19:16:11.000Z",
+      "strategy": "headings",
+      "fetched": "2026-12-22T21:10:30Z"
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "yahoo",
+      "name": "Yahoo Sports",
+      "error": "SourceFailure: no Yahoo Sports power rankings article found"
+    },
+    {
+      "id": "sportingnews",
+      "name": "Sporting News",
+      "error": "SourceFailure: no Sporting News power rankings article found"
+    },
+    {
+      "id": "foxsports",
+      "name": "FOX Sports",
+      "error": "SourceFailure: no FOX Sports power rankings article found"
+    }
+  ],
+  "notes": {
+    "biggest_riser": "CAR",
+    "biggest_faller": "PIT",
+    "most_divisive": "KC",
+    "most_agreed": "SF"
+  },
+  "teams": {
+    "SF": {
+      "rank": 1,
+      "avg": 1.0,
+      "median": 1,
+      "high": 1,
+      "low": 1,
+      "spread": 0,
+      "stdev": 0.0,
+      "n": 5,
+      "ranks": {
+        "espn": 1,
+        "nfl": 1,
+        "cbs": 1,
+        "sharpfootball": 1,
+        "bleacherreport": 1
+      },
+      "prev": 1,
+      "delta": 0,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 0,
+        "cbs": 0,
+        "sharpfootball": 0,
+        "bleacherreport": 0
+      },
+      "record": "13-1",
+      "differential": 148,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-18T01:15Z",
+        "opponent": "LAC",
+        "home": false,
+        "points_for": 31,
+        "points_against": 21,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "BUF": {
+      "rank": 2,
+      "avg": 2.0,
+      "median": 2,
+      "high": 2,
+      "low": 2,
+      "spread": 0,
+      "stdev": 0.0,
+      "n": 5,
+      "ranks": {
+        "espn": 2,
+        "nfl": 2,
+        "cbs": 2,
+        "sharpfootball": 2,
+        "bleacherreport": 2
+      },
+      "prev": 3,
+      "delta": 1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 0,
+        "cbs": 1,
+        "sharpfootball": 1,
+        "bleacherreport": 1
+      },
+      "record": "12-2",
+      "differential": 115,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T01:20Z",
+        "opponent": "CHI",
+        "home": true,
+        "points_for": 34,
+        "points_against": 28,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "CHI": {
+      "rank": 3,
+      "avg": 3.4,
+      "median": 3,
+      "high": 3,
+      "low": 4,
+      "spread": 1,
+      "stdev": 0.49,
+      "n": 5,
+      "ranks": {
+        "espn": 3,
+        "nfl": 3,
+        "cbs": 4,
+        "sharpfootball": 3,
+        "bleacherreport": 4
+      },
+      "prev": 2,
+      "delta": -1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 0,
+        "cbs": -2,
+        "sharpfootball": -1,
+        "bleacherreport": -2
+      },
+      "record": "11-3",
+      "differential": 87,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T01:20Z",
+        "opponent": "BUF",
+        "home": false,
+        "points_for": 28,
+        "points_against": 34,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "DET": {
+      "rank": 4,
+      "avg": 4.0,
+      "median": 4,
+      "high": 3,
+      "low": 5,
+      "spread": 2,
+      "stdev": 0.63,
+      "n": 5,
+      "ranks": {
+        "espn": 4,
+        "nfl": 4,
+        "cbs": 5,
+        "sharpfootball": 4,
+        "bleacherreport": 3
+      },
+      "prev": 4,
+      "delta": 0,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 1,
+        "cbs": 0,
+        "sharpfootball": 1,
+        "bleacherreport": 1
+      },
+      "record": "11-3",
+      "differential": 82,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-21T01:20Z",
+        "opponent": "MIN",
+        "home": false,
+        "points_for": 27,
+        "points_against": 24,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "DEN": {
+      "rank": 5,
+      "avg": 6.0,
+      "median": 7,
+      "high": 3,
+      "low": 8,
+      "spread": 5,
+      "stdev": 1.79,
+      "n": 5,
+      "ranks": {
+        "espn": 8,
+        "nfl": 7,
+        "cbs": 3,
+        "sharpfootball": 7,
+        "bleacherreport": 5
+      },
+      "prev": 6,
+      "delta": 1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 0,
+        "cbs": 1,
+        "sharpfootball": 1,
+        "bleacherreport": 0
+      },
+      "record": "11-3",
+      "differential": 38,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T21:25Z",
+        "opponent": "LV",
+        "home": false,
+        "points_for": 31,
+        "points_against": 30,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "JAX": {
+      "rank": 6,
+      "avg": 6.6,
+      "median": 6,
+      "high": 5,
+      "low": 9,
+      "spread": 4,
+      "stdev": 1.36,
+      "n": 5,
+      "ranks": {
+        "espn": 9,
+        "nfl": 6,
+        "cbs": 6,
+        "sharpfootball": 5,
+        "bleacherreport": 7
+      },
+      "prev": 7,
+      "delta": 1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 0,
+        "cbs": 2,
+        "sharpfootball": -1,
+        "bleacherreport": 3
+      },
+      "record": "10-4",
+      "differential": 143,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "HOU",
+        "home": false,
+        "points_for": 16,
+        "points_against": 10,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "MIN": {
+      "rank": 7,
+      "avg": 6.6,
+      "median": 7,
+      "high": 5,
+      "low": 8,
+      "spread": 3,
+      "stdev": 1.36,
+      "n": 5,
+      "ranks": {
+        "espn": 5,
+        "nfl": 5,
+        "cbs": 7,
+        "sharpfootball": 8,
+        "bleacherreport": 8
+      },
+      "prev": 5,
+      "delta": -2,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -1,
+        "cbs": -1,
+        "sharpfootball": 1,
+        "bleacherreport": -2
+      },
+      "record": "10-4",
+      "differential": 50,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-21T01:20Z",
+        "opponent": "DET",
+        "home": true,
+        "points_for": 24,
+        "points_against": 27,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "SEA": {
+      "rank": 8,
+      "avg": 7.8,
+      "median": 8,
+      "high": 6,
+      "low": 10,
+      "spread": 4,
+      "stdev": 1.6,
+      "n": 5,
+      "ranks": {
+        "espn": 10,
+        "nfl": 8,
+        "cbs": 9,
+        "sharpfootball": 6,
+        "bleacherreport": 6
+      },
+      "prev": 10,
+      "delta": 2,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 0,
+        "cbs": 1,
+        "sharpfootball": 0,
+        "bleacherreport": 3
+      },
+      "record": "9-5",
+      "differential": 107,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-19T22:00Z",
+        "opponent": "PHI",
+        "home": false,
+        "points_for": 25,
+        "points_against": 17,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "CIN": {
+      "rank": 9,
+      "avg": 9.4,
+      "median": 9,
+      "high": 7,
+      "low": 14,
+      "spread": 7,
+      "stdev": 2.42,
+      "n": 5,
+      "ranks": {
+        "espn": 7,
+        "nfl": 14,
+        "cbs": 8,
+        "sharpfootball": 9,
+        "bleacherreport": 9
+      },
+      "prev": 8,
+      "delta": -1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -4,
+        "cbs": -1,
+        "sharpfootball": 1,
+        "bleacherreport": -2
+      },
+      "record": "9-5",
+      "differential": 61,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "CAR",
+        "home": false,
+        "points_for": 20,
+        "points_against": 45,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "KC": {
+      "rank": 10,
+      "avg": 10.2,
+      "median": 10,
+      "high": 6,
+      "low": 15,
+      "spread": 9,
+      "stdev": 2.86,
+      "n": 5,
+      "ranks": {
+        "espn": 6,
+        "nfl": 15,
+        "cbs": 10,
+        "sharpfootball": 10,
+        "bleacherreport": 10
+      },
+      "prev": 9,
+      "delta": -1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -4,
+        "cbs": -1,
+        "sharpfootball": -3,
+        "bleacherreport": -2
+      },
+      "record": "9-5",
+      "differential": 99,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-22T01:15Z",
+        "opponent": "NE",
+        "home": true,
+        "points_for": 20,
+        "points_against": 23,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "CAR": {
+      "rank": 11,
+      "avg": 12.0,
+      "median": 11,
+      "high": 9,
+      "low": 16,
+      "spread": 7,
+      "stdev": 2.37,
+      "n": 5,
+      "ranks": {
+        "espn": 16,
+        "nfl": 9,
+        "cbs": 11,
+        "sharpfootball": 13,
+        "bleacherreport": 11
+      },
+      "prev": 16,
+      "delta": 5,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 5,
+        "cbs": 6,
+        "sharpfootball": 2,
+        "bleacherreport": 3
+      },
+      "record": "8-6",
+      "differential": 32,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "CIN",
+        "home": true,
+        "points_for": 45,
+        "points_against": 20,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "GB": {
+      "rank": 12,
+      "avg": 12.6,
+      "median": 12,
+      "high": 11,
+      "low": 15,
+      "spread": 4,
+      "stdev": 1.36,
+      "n": 5,
+      "ranks": {
+        "espn": 12,
+        "nfl": 11,
+        "cbs": 13,
+        "sharpfootball": 15,
+        "bleacherreport": 12
+      },
+      "prev": 13,
+      "delta": 1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 5,
+        "cbs": 1,
+        "sharpfootball": -2,
+        "bleacherreport": 1
+      },
+      "record": "8-6",
+      "differential": 23,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "MIA",
+        "home": true,
+        "points_for": 28,
+        "points_against": 7,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "LAR": {
+      "rank": 13,
+      "avg": 12.8,
+      "median": 12,
+      "high": 11,
+      "low": 16,
+      "spread": 5,
+      "stdev": 1.94,
+      "n": 5,
+      "ranks": {
+        "espn": 11,
+        "nfl": 16,
+        "cbs": 12,
+        "sharpfootball": 11,
+        "bleacherreport": 14
+      },
+      "prev": 14,
+      "delta": 1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 3,
+        "cbs": 1,
+        "sharpfootball": 1,
+        "bleacherreport": 2
+      },
+      "record": "8-6",
+      "differential": 59,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T21:25Z",
+        "opponent": "DAL",
+        "home": true,
+        "points_for": 30,
+        "points_against": 23,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "NYG": {
+      "rank": 14,
+      "avg": 13.8,
+      "median": 15,
+      "high": 10,
+      "low": 16,
+      "spread": 6,
+      "stdev": 2.14,
+      "n": 5,
+      "ranks": {
+        "espn": 15,
+        "nfl": 10,
+        "cbs": 15,
+        "sharpfootball": 16,
+        "bleacherreport": 13
+      },
+      "prev": 15,
+      "delta": 1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 3,
+        "cbs": 0,
+        "sharpfootball": 1,
+        "bleacherreport": 2
+      },
+      "record": "8-5-1",
+      "differential": -14,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "CLE",
+        "home": true,
+        "points_for": 21,
+        "points_against": 13,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "CLE": {
+      "rank": 15,
+      "avg": 14.0,
+      "median": 13,
+      "high": 12,
+      "low": 17,
+      "spread": 5,
+      "stdev": 2.1,
+      "n": 5,
+      "ranks": {
+        "espn": 13,
+        "nfl": 12,
+        "cbs": 16,
+        "sharpfootball": 12,
+        "bleacherreport": 17
+      },
+      "prev": 11,
+      "delta": -4,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -3,
+        "cbs": -5,
+        "sharpfootball": -1,
+        "bleacherreport": -6
+      },
+      "record": "8-6",
+      "differential": -12,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "NYG",
+        "home": false,
+        "points_for": 13,
+        "points_against": 21,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "NE": {
+      "rank": 16,
+      "avg": 14.6,
+      "median": 14,
+      "high": 13,
+      "low": 17,
+      "spread": 4,
+      "stdev": 1.36,
+      "n": 5,
+      "ranks": {
+        "espn": 17,
+        "nfl": 13,
+        "cbs": 14,
+        "sharpfootball": 14,
+        "bleacherreport": 15
+      },
+      "prev": 17,
+      "delta": 1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 2,
+        "cbs": 2,
+        "sharpfootball": 2,
+        "bleacherreport": 2
+      },
+      "record": "8-6",
+      "differential": 8,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-22T01:15Z",
+        "opponent": "KC",
+        "home": false,
+        "points_for": 23,
+        "points_against": 20,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "PIT": {
+      "rank": 17,
+      "avg": 16.6,
+      "median": 17,
+      "high": 14,
+      "low": 19,
+      "spread": 5,
+      "stdev": 1.62,
+      "n": 5,
+      "ranks": {
+        "espn": 14,
+        "nfl": 19,
+        "cbs": 17,
+        "sharpfootball": 17,
+        "bleacherreport": 16
+      },
+      "prev": 12,
+      "delta": -5,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -7,
+        "cbs": -5,
+        "sharpfootball": -3,
+        "bleacherreport": -4
+      },
+      "record": "8-5-1",
+      "differential": 20,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "BAL",
+        "home": true,
+        "points_for": 13,
+        "points_against": 13,
+        "result": "T",
+        "completed": true,
+        "detail": "Final/OT"
+      }
+    },
+    "WSH": {
+      "rank": 18,
+      "avg": 18.4,
+      "median": 18,
+      "high": 18,
+      "low": 20,
+      "spread": 2,
+      "stdev": 0.8,
+      "n": 5,
+      "ranks": {
+        "espn": 18,
+        "nfl": 20,
+        "cbs": 18,
+        "sharpfootball": 18,
+        "bleacherreport": 18
+      },
+      "prev": 18,
+      "delta": 0,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -2,
+        "cbs": 0,
+        "sharpfootball": 0,
+        "bleacherreport": 0
+      },
+      "record": "6-7-1",
+      "differential": -20,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "ATL",
+        "home": true,
+        "points_for": 21,
+        "points_against": 22,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "LV": {
+      "rank": 19,
+      "avg": 20.8,
+      "median": 22,
+      "high": 17,
+      "low": 22,
+      "spread": 5,
+      "stdev": 1.94,
+      "n": 5,
+      "ranks": {
+        "espn": 22,
+        "nfl": 17,
+        "cbs": 22,
+        "sharpfootball": 22,
+        "bleacherreport": 21
+      },
+      "prev": 22,
+      "delta": 3,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 6,
+        "cbs": 1,
+        "sharpfootball": 1,
+        "bleacherreport": 1
+      },
+      "record": "5-9",
+      "differential": -73,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T21:25Z",
+        "opponent": "DEN",
+        "home": true,
+        "points_for": 30,
+        "points_against": 31,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "DAL": {
+      "rank": 20,
+      "avg": 21.0,
+      "median": 20,
+      "high": 19,
+      "low": 26,
+      "spread": 7,
+      "stdev": 2.61,
+      "n": 5,
+      "ranks": {
+        "espn": 21,
+        "nfl": 26,
+        "cbs": 19,
+        "sharpfootball": 19,
+        "bleacherreport": 20
+      },
+      "prev": 21,
+      "delta": 1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 1,
+        "cbs": 0,
+        "sharpfootball": 2,
+        "bleacherreport": 1
+      },
+      "record": "5-9",
+      "differential": -9,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T21:25Z",
+        "opponent": "LAR",
+        "home": false,
+        "points_for": 23,
+        "points_against": 30,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "HOU": {
+      "rank": 21,
+      "avg": 21.4,
+      "median": 20,
+      "high": 19,
+      "low": 25,
+      "spread": 6,
+      "stdev": 2.58,
+      "n": 5,
+      "ranks": {
+        "espn": 19,
+        "nfl": 25,
+        "cbs": 24,
+        "sharpfootball": 20,
+        "bleacherreport": 19
+      },
+      "prev": 20,
+      "delta": -1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -5,
+        "cbs": -3,
+        "sharpfootball": -1,
+        "bleacherreport": 0
+      },
+      "record": "5-9",
+      "differential": 28,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "JAX",
+        "home": true,
+        "points_for": 10,
+        "points_against": 16,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "NYJ": {
+      "rank": 22,
+      "avg": 21.8,
+      "median": 22,
+      "high": 18,
+      "low": 25,
+      "spread": 7,
+      "stdev": 2.32,
+      "n": 5,
+      "ranks": {
+        "espn": 23,
+        "nfl": 18,
+        "cbs": 21,
+        "sharpfootball": 25,
+        "bleacherreport": 22
+      },
+      "prev": 23,
+      "delta": 1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 3,
+        "cbs": 1,
+        "sharpfootball": 0,
+        "bleacherreport": 2
+      },
+      "record": "5-9",
+      "differential": -27,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T21:05Z",
+        "opponent": "ARI",
+        "home": false,
+        "points_for": 35,
+        "points_against": 14,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "TB": {
+      "rank": 23,
+      "avg": 22.2,
+      "median": 23,
+      "high": 20,
+      "low": 24,
+      "spread": 4,
+      "stdev": 1.83,
+      "n": 5,
+      "ranks": {
+        "espn": 20,
+        "nfl": 24,
+        "cbs": 20,
+        "sharpfootball": 24,
+        "bleacherreport": 23
+      },
+      "prev": 19,
+      "delta": -4,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -7,
+        "cbs": 0,
+        "sharpfootball": -4,
+        "bleacherreport": -3
+      },
+      "record": "5-9",
+      "differential": -7,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "NO",
+        "home": true,
+        "points_for": 20,
+        "points_against": 32,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "BAL": {
+      "rank": 24,
+      "avg": 25.0,
+      "median": 25,
+      "high": 21,
+      "low": 29,
+      "spread": 8,
+      "stdev": 2.61,
+      "n": 5,
+      "ranks": {
+        "espn": 26,
+        "nfl": 29,
+        "cbs": 25,
+        "sharpfootball": 21,
+        "bleacherreport": 24
+      },
+      "prev": 24,
+      "delta": 0,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 0,
+        "cbs": 0,
+        "sharpfootball": 1,
+        "bleacherreport": -1
+      },
+      "record": "4-9-1",
+      "differential": -56,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "PIT",
+        "home": false,
+        "points_for": 13,
+        "points_against": 13,
+        "result": "T",
+        "completed": true,
+        "detail": "Final/OT"
+      }
+    },
+    "ATL": {
+      "rank": 25,
+      "avg": 25.6,
+      "median": 25,
+      "high": 23,
+      "low": 28,
+      "spread": 5,
+      "stdev": 1.74,
+      "n": 5,
+      "ranks": {
+        "espn": 25,
+        "nfl": 27,
+        "cbs": 23,
+        "sharpfootball": 28,
+        "bleacherreport": 25
+      },
+      "prev": 27,
+      "delta": 2,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 4,
+        "cbs": 1,
+        "sharpfootball": 3,
+        "bleacherreport": 3
+      },
+      "record": "4-10",
+      "differential": -92,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "WSH",
+        "home": false,
+        "points_for": 22,
+        "points_against": 21,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "NO": {
+      "rank": 26,
+      "avg": 25.6,
+      "median": 26,
+      "high": 22,
+      "low": 29,
+      "spread": 7,
+      "stdev": 2.73,
+      "n": 5,
+      "ranks": {
+        "espn": 29,
+        "nfl": 22,
+        "cbs": 26,
+        "sharpfootball": 23,
+        "bleacherreport": 28
+      },
+      "prev": 26,
+      "delta": 0,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 4,
+        "cbs": 0,
+        "sharpfootball": 1,
+        "bleacherreport": 3
+      },
+      "record": "4-10",
+      "differential": -70,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "TB",
+        "home": false,
+        "points_for": 32,
+        "points_against": 20,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "TEN": {
+      "rank": 27,
+      "avg": 26.8,
+      "median": 27,
+      "high": 21,
+      "low": 30,
+      "spread": 9,
+      "stdev": 3.12,
+      "n": 5,
+      "ranks": {
+        "espn": 30,
+        "nfl": 21,
+        "cbs": 29,
+        "sharpfootball": 27,
+        "bleacherreport": 27
+      },
+      "prev": 31,
+      "delta": 4,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 3,
+        "cbs": 2,
+        "sharpfootball": 1,
+        "bleacherreport": 3
+      },
+      "record": "3-11",
+      "differential": -104,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "IND",
+        "home": true,
+        "points_for": 20,
+        "points_against": 14,
+        "result": "W",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "IND": {
+      "rank": 28,
+      "avg": 27.2,
+      "median": 28,
+      "high": 23,
+      "low": 29,
+      "spread": 6,
+      "stdev": 2.23,
+      "n": 5,
+      "ranks": {
+        "espn": 28,
+        "nfl": 23,
+        "cbs": 27,
+        "sharpfootball": 29,
+        "bleacherreport": 29
+      },
+      "prev": 25,
+      "delta": -3,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -1,
+        "cbs": 0,
+        "sharpfootball": -3,
+        "bleacherreport": -2
+      },
+      "record": "4-10",
+      "differential": -69,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "TEN",
+        "home": false,
+        "points_for": 14,
+        "points_against": 20,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "PHI": {
+      "rank": 29,
+      "avg": 27.4,
+      "median": 28,
+      "high": 24,
+      "low": 31,
+      "spread": 7,
+      "stdev": 2.33,
+      "n": 5,
+      "ranks": {
+        "espn": 24,
+        "nfl": 28,
+        "cbs": 28,
+        "sharpfootball": 31,
+        "bleacherreport": 26
+      },
+      "prev": 28,
+      "delta": -1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": 4,
+        "cbs": 0,
+        "sharpfootball": -1,
+        "bleacherreport": -1
+      },
+      "record": "4-10",
+      "differential": -105,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-19T22:00Z",
+        "opponent": "SEA",
+        "home": true,
+        "points_for": 17,
+        "points_against": 25,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "ARI": {
+      "rank": 30,
+      "avg": 29.8,
+      "median": 30,
+      "high": 27,
+      "low": 32,
+      "spread": 5,
+      "stdev": 1.6,
+      "n": 5,
+      "ranks": {
+        "espn": 27,
+        "nfl": 32,
+        "cbs": 30,
+        "sharpfootball": 30,
+        "bleacherreport": 30
+      },
+      "prev": 29,
+      "delta": -1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -4,
+        "cbs": -1,
+        "sharpfootball": -1,
+        "bleacherreport": -4
+      },
+      "record": "4-10",
+      "differential": -162,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T21:05Z",
+        "opponent": "NYJ",
+        "home": true,
+        "points_for": 14,
+        "points_against": 35,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "LAC": {
+      "rank": 31,
+      "avg": 29.8,
+      "median": 31,
+      "high": 26,
+      "low": 31,
+      "spread": 5,
+      "stdev": 1.94,
+      "n": 5,
+      "ranks": {
+        "espn": 31,
+        "nfl": 30,
+        "cbs": 31,
+        "sharpfootball": 26,
+        "bleacherreport": 31
+      },
+      "prev": 30,
+      "delta": -1,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -5,
+        "cbs": -1,
+        "sharpfootball": 1,
+        "bleacherreport": -2
+      },
+      "record": "2-12",
+      "differential": -118,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-18T01:15Z",
+        "opponent": "SF",
+        "home": true,
+        "points_for": 21,
+        "points_against": 31,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    },
+    "MIA": {
+      "rank": 32,
+      "avg": 31.8,
+      "median": 32,
+      "high": 31,
+      "low": 32,
+      "spread": 1,
+      "stdev": 0.4,
+      "n": 5,
+      "ranks": {
+        "espn": 32,
+        "nfl": 31,
+        "cbs": 32,
+        "sharpfootball": 32,
+        "bleacherreport": 32
+      },
+      "prev": 32,
+      "delta": 0,
+      "source_delta": {
+        "espn": 0,
+        "nfl": -1,
+        "cbs": 0,
+        "sharpfootball": 0,
+        "bleacherreport": 0
+      },
+      "record": "1-13",
+      "differential": -162,
+      "last_game": {
+        "week": 15,
+        "label": "Week 15",
+        "season_type": "regular",
+        "date": "2026-12-20T18:00Z",
+        "opponent": "GB",
+        "home": false,
+        "points_for": 7,
+        "points_against": 28,
+        "result": "L",
+        "completed": true,
+        "detail": "Final"
+      }
+    }
+  }
+}

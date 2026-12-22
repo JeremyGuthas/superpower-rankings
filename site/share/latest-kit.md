@@ -1,9 +1,9 @@
-# Weekly share kit — 2026 Week 15
+# Weekly share kit — 2026 Week 16
 
 Generated automatically. Paste as-is; nothing here needs rewriting.
 
-Image to attach: https://superpowerrankings.com/share/og/2026-week-15.png
-Page to link:    https://superpowerrankings.com/2026/week-15/
+Image to attach: https://superpowerrankings.com/share/og/2026-week-16.png
+Page to link:    https://superpowerrankings.com/2026/week-16/
 
 ---
 
@@ -11,32 +11,32 @@ Page to link:    https://superpowerrankings.com/2026/week-15/
 
 **Title**
 
-[OC] 2026 Week 15 NFL Power Rankings — every major outlet averaged into one board
+[OC] 2026 Week 16 NFL Power Rankings — every major outlet averaged into one board
 
 **Body**
 
 I average every major NFL power ranking into one consensus board —
 ESPN, NFL.com, CBS Sports, Sharp Football Analysis, Bleacher Report this week. Full table with each outlet's rank for all 32:
-https://superpowerrankings.com/2026/week-15/
+https://superpowerrankings.com/2026/week-16/
 
 Top 10:
 
 1. San Francisco 49ers — 1.00
-2. Chicago Bears — 2.40
-3. Buffalo Bills — 2.60
-4. Detroit Lions — 4.60 (▲1)
-5. Minnesota Vikings — 6.00 (▲2)
-6. Denver Broncos — 6.40
-7. Jacksonville Jaguars — 7.40 (▲1)
-8. Cincinnati Bengals — 8.20 (▲2)
-9. Kansas City Chiefs — 8.20 (▼5)
-10. Seattle Seahawks — 8.60 (▼1)
+2. Buffalo Bills — 2.00 (▲1)
+3. Chicago Bears — 3.40 (▼1)
+4. Detroit Lions — 4.00
+5. Denver Broncos — 6.00 (▲1)
+6. Jacksonville Jaguars — 6.60 (▲1)
+7. Minnesota Vikings — 6.60 (▼2)
+8. Seattle Seahawks — 7.80 (▲2)
+9. Cincinnati Bengals — 9.40 (▼1)
+10. Kansas City Chiefs — 10.20 (▼1)
 
 What stood out:
 
-- **Tennessee Titans** — NFL.com has them at #24, 7 spots higher than the consensus #31.
-- **Dallas Cowboys** — NFL.com has them at #27, 6 spots lower than the consensus #21.
-- **Cleveland Browns** — #11 in the consensus but #17 at the book (+10000); the media is the believer.
+- **Dallas Cowboys** — NFL.com has them at #26, 6 spots lower than the consensus #20.
+- **Tennessee Titans** — NFL.com has them at #21, 6 spots higher than the consensus #27.
+- **Pittsburgh Steelers** (8-5-1) sit #17 but rank #11 on results — 6 spots behind what they have earned.
 
 The whole archive is free JSON if anyone wants to play with it: https://superpowerrankings.com/api/
 
@@ -44,17 +44,17 @@ The whole archive is free JSON if anyone wants to play with it: https://superpow
 
 ## X / Bluesky
 
-2026 Week 15 NFL power rankings — 5 outlets averaged into one board.
+2026 Week 16 NFL power rankings — 5 outlets averaged into one board.
 
-Tennessee Titans — NFL.com has them at #24, 7 spots higher than the consensus #31.
+Dallas Cowboys — NFL.com has them at #26, 6 spots lower than the consensus #20.
 
-Full 32: https://superpowerrankings.com/2026/week-15/
+Full 32: https://superpowerrankings.com/2026/week-16/
 
 ---
 
 ## One-line version, for a group chat
 
-2026 Week 15 consensus rankings, 5 outlets averaged: https://superpowerrankings.com/2026/week-15/
+2026 Week 16 consensus rankings, 5 outlets averaged: https://superpowerrankings.com/2026/week-16/
 
 ---
 
