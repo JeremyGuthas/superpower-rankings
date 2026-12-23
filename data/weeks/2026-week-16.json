@@ -3,7 +3,7 @@
   "week": 16,
   "label": "Week 16",
   "games_through": 15,
-  "generated": "2026-12-22T21:10:30+00:00",
+  "generated": "2026-12-23T00:09:49+00:00",
   "sources": [
     {
       "id": "espn",
@@ -13,7 +13,7 @@
       "author": "NFL Nation",
       "published": "2026-12-15T16:43:24Z",
       "strategy": "headings",
-      "fetched": "2026-12-22T21:10:20Z"
+      "fetched": "2026-12-23T00:09:36Z"
     },
     {
       "id": "nfl",
@@ -23,7 +23,7 @@
       "author": "Nick Shook",
       "published": "2026-12-22T15:45:45.161Z",
       "strategy": "rank-label",
-      "fetched": "2026-12-22T21:10:23Z"
+      "fetched": "2026-12-23T00:09:39Z"
     },
     {
       "id": "cbs",
@@ -33,7 +33,7 @@
       "author": "Pete Prisco",
       "published": "2026-12-22T09:00:00+00:00",
       "strategy": "split-lines",
-      "fetched": "2026-12-22T21:10:23Z"
+      "fetched": "2026-12-23T00:09:39Z"
     },
     {
       "id": "sharpfootball",
@@ -43,7 +43,7 @@
       "author": "Raymond Summerlin",
       "published": "2026-12-22T10:15:01-05:00",
       "strategy": "headings",
-      "fetched": "2026-12-22T21:10:23Z"
+      "fetched": "2026-12-23T00:09:39Z"
     },
     {
       "id": "bleacherreport",
@@ -53,14 +53,14 @@
       "author": "Gary Davenport",
       "published": "2026-12-21T19:16:11.000Z",
       "strategy": "headings",
-      "fetched": "2026-12-22T21:10:30Z"
+      "fetched": "2026-12-23T00:09:49Z"
     }
   ],
   "failed_sources": [
     {
       "id": "yahoo",
       "name": "Yahoo Sports",
-      "error": "SourceFailure: no Yahoo Sports power rankings article found"
+      "error": "could not parse a full 1-32 ranking (headings: no candidates; rank-label: no candidates; numbered-lines: no candidates; split-lines: no candidates)"
     },
     {
       "id": "sportingnews",
