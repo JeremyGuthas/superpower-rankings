@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-23T00:09:49+00:00",
+  "generated": "2026-12-29T21:58:43+00:00",
   "default_season": 2026,
   "seasons": [
     {
       "season": 2026,
-      "latest_week": 16,
+      "latest_week": 17,
       "weeks": [
         {
           "week": 1,
@@ -70,6 +70,11 @@
           "week": 16,
           "label": "Week 16",
           "sources": 5
+        },
+        {
+          "week": 17,
+          "label": "Week 17",
+          "sources": 6
         }
       ]
     },
