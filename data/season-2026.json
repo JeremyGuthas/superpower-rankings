@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated": "2026-12-29T21:58:43+00:00",
+  "generated": "2026-12-30T01:11:31+00:00",
   "teams": [
     {
       "abbr": "ARI",
@@ -27513,7 +27513,7 @@
       "week": 17,
       "label": "Week 17",
       "games_through": 16,
-      "generated": "2026-12-29T21:58:43+00:00",
+      "generated": "2026-12-30T01:11:31+00:00",
       "sources": [
         {
           "id": "espn",
@@ -27523,7 +27523,7 @@
           "author": "NFL Nation",
           "published": "2026-12-29T15:52:36Z",
           "strategy": "headings",
-          "fetched": "2026-12-29T21:58:32Z"
+          "fetched": "2026-12-30T01:11:15Z"
         },
         {
           "id": "nfl",
@@ -27533,7 +27533,7 @@
           "author": "Nick Shook",
           "published": "2026-12-29T16:14:08.454Z",
           "strategy": "rank-label",
-          "fetched": "2026-12-29T21:58:35Z"
+          "fetched": "2026-12-30T01:11:18Z"
         },
         {
           "id": "cbs",
@@ -27543,7 +27543,7 @@
           "author": "Pete Prisco",
           "published": "2026-12-22T09:00:00+00:00",
           "strategy": "split-lines",
-          "fetched": "2026-12-29T21:58:35Z"
+          "fetched": "2026-12-30T01:11:18Z"
         },
         {
           "id": "sharpfootball",
@@ -27553,17 +27553,7 @@
           "author": "Raymond Summerlin",
           "published": "2026-12-29T09:00:01-05:00",
           "strategy": "headings",
-          "fetched": "2026-12-29T21:58:35Z"
-        },
-        {
-          "id": "yahoo",
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/2026-nfl-week-17-power-203000505.html",
-          "title": "2026 NFL Week 17 Power Rankings: This Cowboys season needs to end",
-          "author": "RJ Ochoa",
-          "published": "2026-12-29T20:30:00Z",
-          "strategy": "numbered-lines",
-          "fetched": "2026-12-29T21:58:38Z"
+          "fetched": "2026-12-30T01:11:18Z"
         },
         {
           "id": "bleacherreport",
@@ -27573,10 +27563,15 @@
           "author": "B/R NFL Staff",
           "published": "2026-12-28T18:50:17.000Z",
           "strategy": "headings",
-          "fetched": "2026-12-29T21:58:43Z"
+          "fetched": "2026-12-30T01:11:31Z"
         }
       ],
       "failed_sources": [
+        {
+          "id": "yahoo",
+          "name": "Yahoo Sports",
+          "error": "could not parse a full 1-32 ranking (headings: no candidates; rank-label: no candidates; numbered-lines: no candidates; split-lines: no candidates)"
+        },
         {
           "id": "sportingnews",
           "name": "Sporting News",
@@ -27592,24 +27587,23 @@
         "biggest_riser": "NYJ",
         "biggest_faller": "MIN",
         "most_divisive": "PIT",
-        "most_agreed": "CAR"
+        "most_agreed": "BUF"
       },
       "teams": {
         "SF": {
           "rank": 1,
-          "avg": 1.5,
-          "median": 1.0,
+          "avg": 1.6,
+          "median": 1,
           "high": 1,
           "low": 3,
           "spread": 2,
-          "stdev": 0.76,
-          "n": 6,
+          "stdev": 0.8,
+          "n": 5,
           "ranks": {
             "espn": 1,
             "nfl": 3,
             "cbs": 1,
             "sharpfootball": 1,
-            "yahoo": 1,
             "bleacherreport": 2
           },
           "prev": 1,
@@ -27619,7 +27613,6 @@
             "nfl": -2,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": -1
           },
           "record": "13-2",
@@ -27638,41 +27631,40 @@
             "detail": "Final"
           },
           "sos_played": 17.07,
-          "sos_remaining": 29.5,
+          "sos_remaining": 30,
           "opponents_remaining": 2,
-          "sos_full": 18.53,
+          "sos_full": 18.59,
           "next_game": {
             "week": 17,
             "label": "Week 17",
             "date": "2027-01-03T21:25Z",
             "opponent": "PHI",
             "home": true,
-            "opponent_rank": 28
+            "opponent_rank": 29
           },
           "outlier": null,
           "record_rank": 1,
           "divergence": 0,
           "market_rank": 1,
-          "market_odds": "+260",
-          "market_probability": 0.23787,
+          "market_odds": "+250",
+          "market_probability": 0.24394,
           "market_gap": 0,
           "sos_rank": 32
         },
         "BUF": {
           "rank": 2,
-          "avg": 1.83,
-          "median": 2.0,
+          "avg": 1.6,
+          "median": 2,
           "high": 1,
-          "low": 3,
-          "spread": 2,
-          "stdev": 0.69,
-          "n": 6,
+          "low": 2,
+          "spread": 1,
+          "stdev": 0.49,
+          "n": 5,
           "ranks": {
             "espn": 2,
             "nfl": 1,
             "cbs": 2,
             "sharpfootball": 2,
-            "yahoo": 3,
             "bleacherreport": 1
           },
           "prev": 2,
@@ -27682,7 +27674,6 @@
             "nfl": 1,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": 1
           },
           "record": "13-2",
@@ -27700,10 +27691,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 15.8,
+          "sos_played": 15.87,
           "sos_remaining": 25.5,
           "opponents_remaining": 2,
-          "sos_full": 16.94,
+          "sos_full": 17,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -27717,25 +27708,24 @@
           "divergence": 0,
           "market_rank": 2,
           "market_odds": "+400",
-          "market_probability": 0.17126,
+          "market_probability": 0.17076,
           "market_gap": 0,
-          "sos_rank": 29
+          "sos_rank": 31
         },
         "CHI": {
           "rank": 3,
-          "avg": 3.33,
-          "median": 3.5,
+          "avg": 3.2,
+          "median": 3,
           "high": 2,
           "low": 4,
           "spread": 2,
           "stdev": 0.75,
-          "n": 6,
+          "n": 5,
           "ranks": {
             "espn": 3,
             "nfl": 2,
             "cbs": 4,
             "sharpfootball": 3,
-            "yahoo": 4,
             "bleacherreport": 4
           },
           "prev": 3,
@@ -27745,7 +27735,6 @@
             "nfl": 1,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": 0
           },
           "record": "12-3",
@@ -27763,10 +27752,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 15.47,
+          "sos_played": 15.67,
           "sos_remaining": 7,
           "opponents_remaining": 2,
-          "sos_full": 14.47,
+          "sos_full": 14.65,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -27780,25 +27769,24 @@
           "divergence": 0,
           "market_rank": 4,
           "market_odds": "+830",
-          "market_probability": 0.09208,
+          "market_probability": 0.09181,
           "market_gap": -1,
           "sos_rank": 3
         },
         "DET": {
           "rank": 4,
-          "avg": 3.67,
-          "median": 4.0,
-          "high": 2,
+          "avg": 4.0,
+          "median": 4,
+          "high": 3,
           "low": 5,
-          "spread": 3,
-          "stdev": 0.94,
-          "n": 6,
+          "spread": 2,
+          "stdev": 0.63,
+          "n": 5,
           "ranks": {
             "espn": 4,
             "nfl": 4,
             "cbs": 5,
             "sharpfootball": 4,
-            "yahoo": 2,
             "bleacherreport": 3
           },
           "prev": 4,
@@ -27808,7 +27796,6 @@
             "nfl": 0,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": 0
           },
           "record": "12-3",
@@ -27843,25 +27830,24 @@
           "divergence": 0,
           "market_rank": 8,
           "market_odds": "+1500",
-          "market_probability": 0.05352,
+          "market_probability": 0.05336,
           "market_gap": -4,
           "sos_rank": 5
         },
         "JAX": {
           "rank": 5,
-          "avg": 6.17,
-          "median": 6.0,
+          "avg": 6.2,
+          "median": 6,
           "high": 5,
           "low": 7,
           "spread": 2,
-          "stdev": 0.69,
-          "n": 6,
+          "stdev": 0.75,
+          "n": 5,
           "ranks": {
             "espn": 7,
             "nfl": 7,
             "cbs": 6,
             "sharpfootball": 6,
-            "yahoo": 6,
             "bleacherreport": 5
           },
           "prev": 6,
@@ -27871,7 +27857,6 @@
             "nfl": -1,
             "cbs": 0,
             "sharpfootball": -1,
-            "yahoo": null,
             "bleacherreport": 2
           },
           "record": "11-4",
@@ -27889,10 +27874,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 18.67,
-          "sos_remaining": 23,
+          "sos_played": 18.6,
+          "sos_remaining": 22.5,
           "opponents_remaining": 2,
-          "sos_full": 19.18,
+          "sos_full": 19.06,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -27906,98 +27891,33 @@
           "divergence": 0,
           "market_rank": 3,
           "market_odds": "+800",
-          "market_probability": 0.09515,
+          "market_probability": 0.09487,
           "market_gap": 2,
           "sos_rank": 25
         },
-        "SEA": {
-          "rank": 6,
-          "avg": 6.33,
-          "median": 5.5,
-          "high": 5,
-          "low": 9,
-          "spread": 4,
-          "stdev": 1.6,
-          "n": 6,
-          "ranks": {
-            "espn": 8,
-            "nfl": 5,
-            "cbs": 9,
-            "sharpfootball": 5,
-            "yahoo": 5,
-            "bleacherreport": 6
-          },
-          "prev": 8,
-          "delta": 2,
-          "source_delta": {
-            "espn": 2,
-            "nfl": 3,
-            "cbs": 0,
-            "sharpfootball": 1,
-            "yahoo": null,
-            "bleacherreport": 0
-          },
-          "record": "10-5",
-          "differential": 114,
-          "last_game": {
-            "week": 16,
-            "label": "Week 16",
-            "season_type": "regular",
-            "date": "2026-12-26T01:15Z",
-            "opponent": "LAR",
-            "home": true,
-            "points_for": 20,
-            "points_against": 13,
-            "result": "W",
-            "completed": true,
-            "detail": "Final"
-          },
-          "sos_played": 16.13,
-          "sos_remaining": 12.5,
-          "opponents_remaining": 2,
-          "sos_full": 15.71,
-          "next_game": {
-            "week": 17,
-            "label": "Week 17",
-            "date": "2027-01-03T18:00Z",
-            "opponent": "CAR",
-            "home": false,
-            "opponent_rank": 11
-          },
-          "outlier": null,
-          "record_rank": 7,
-          "divergence": 1,
-          "market_rank": 6,
-          "market_odds": "+1150",
-          "market_probability": 0.06851,
-          "market_gap": 0,
-          "sos_rank": 10
-        },
         "DEN": {
-          "rank": 7,
-          "avg": 6.5,
-          "median": 7.5,
+          "rank": 6,
+          "avg": 6.2,
+          "median": 7,
           "high": 3,
           "low": 8,
           "spread": 5,
-          "stdev": 1.89,
-          "n": 6,
+          "stdev": 1.94,
+          "n": 5,
           "ranks": {
             "espn": 5,
             "nfl": 8,
             "cbs": 3,
             "sharpfootball": 7,
-            "yahoo": 8,
             "bleacherreport": 8
           },
           "prev": 5,
-          "delta": -2,
+          "delta": -1,
           "source_delta": {
             "espn": 3,
             "nfl": -1,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": -3
           },
           "record": "11-4",
@@ -28015,10 +27935,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 15,
+          "sos_played": 15.07,
           "sos_remaining": 23,
           "opponents_remaining": 2,
-          "sos_full": 15.94,
+          "sos_full": 16,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -28029,28 +27949,88 @@
           },
           "outlier": null,
           "record_rank": 6,
-          "divergence": -1,
+          "divergence": 0,
           "market_rank": 9,
           "market_odds": "+1900",
-          "market_probability": 0.04282,
-          "market_gap": -2,
+          "market_probability": 0.04269,
+          "market_gap": -3,
           "sos_rank": 26
+        },
+        "SEA": {
+          "rank": 7,
+          "avg": 6.6,
+          "median": 6,
+          "high": 5,
+          "low": 9,
+          "spread": 4,
+          "stdev": 1.62,
+          "n": 5,
+          "ranks": {
+            "espn": 8,
+            "nfl": 5,
+            "cbs": 9,
+            "sharpfootball": 5,
+            "bleacherreport": 6
+          },
+          "prev": 8,
+          "delta": 1,
+          "source_delta": {
+            "espn": 2,
+            "nfl": 3,
+            "cbs": 0,
+            "sharpfootball": 1,
+            "bleacherreport": 0
+          },
+          "record": "10-5",
+          "differential": 114,
+          "last_game": {
+            "week": 16,
+            "label": "Week 16",
+            "season_type": "regular",
+            "date": "2026-12-26T01:15Z",
+            "opponent": "LAR",
+            "home": true,
+            "points_for": 20,
+            "points_against": 13,
+            "result": "W",
+            "completed": true,
+            "detail": "Final"
+          },
+          "sos_played": 16,
+          "sos_remaining": 12.5,
+          "opponents_remaining": 2,
+          "sos_full": 15.59,
+          "next_game": {
+            "week": 17,
+            "label": "Week 17",
+            "date": "2027-01-03T18:00Z",
+            "opponent": "CAR",
+            "home": false,
+            "opponent_rank": 11
+          },
+          "outlier": null,
+          "record_rank": 7,
+          "divergence": 0,
+          "market_rank": 6,
+          "market_odds": "+1150",
+          "market_probability": 0.0683,
+          "market_gap": 1,
+          "sos_rank": 10
         },
         "KC": {
           "rank": 8,
-          "avg": 7.5,
-          "median": 7.0,
+          "avg": 7.6,
+          "median": 7,
           "high": 6,
           "low": 10,
           "spread": 4,
-          "stdev": 1.5,
-          "n": 6,
+          "stdev": 1.62,
+          "n": 5,
           "ranks": {
             "espn": 6,
             "nfl": 6,
             "cbs": 10,
             "sharpfootball": 9,
-            "yahoo": 7,
             "bleacherreport": 7
           },
           "prev": 10,
@@ -28060,7 +28040,6 @@
             "nfl": 9,
             "cbs": 0,
             "sharpfootball": 1,
-            "yahoo": null,
             "bleacherreport": 3
           },
           "record": "10-5",
@@ -28078,10 +28057,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 16.6,
+          "sos_played": 16.53,
           "sos_remaining": 25,
           "opponents_remaining": 2,
-          "sos_full": 17.59,
+          "sos_full": 17.53,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -28095,25 +28074,24 @@
           "divergence": 0,
           "market_rank": 5,
           "market_odds": "+1050",
-          "market_probability": 0.07446,
+          "market_probability": 0.07424,
           "market_gap": 3,
           "sos_rank": 28
         },
         "CIN": {
           "rank": 9,
           "avg": 9.0,
-          "median": 9.0,
+          "median": 9,
           "high": 8,
           "low": 11,
           "spread": 3,
-          "stdev": 1.0,
-          "n": 6,
+          "stdev": 1.1,
+          "n": 5,
           "ranks": {
             "espn": 9,
             "nfl": 11,
             "cbs": 8,
             "sharpfootball": 8,
-            "yahoo": 9,
             "bleacherreport": 9
           },
           "prev": 9,
@@ -28123,7 +28101,6 @@
             "nfl": 3,
             "cbs": 0,
             "sharpfootball": 1,
-            "yahoo": null,
             "bleacherreport": 0
           },
           "record": "10-5",
@@ -28141,10 +28118,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 19.87,
+          "sos_played": 19.93,
           "sos_remaining": 19.5,
           "opponents_remaining": 2,
-          "sos_full": 19.82,
+          "sos_full": 19.88,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -28158,25 +28135,24 @@
           "divergence": 0,
           "market_rank": 7,
           "market_odds": "+1500",
-          "market_probability": 0.05352,
+          "market_probability": 0.05336,
           "market_gap": 2,
-          "sos_rank": 19
+          "sos_rank": 20
         },
         "MIN": {
           "rank": 10,
-          "avg": 9.83,
-          "median": 10.0,
+          "avg": 9.4,
+          "median": 10,
           "high": 7,
-          "low": 12,
-          "spread": 5,
-          "stdev": 1.57,
-          "n": 6,
+          "low": 11,
+          "spread": 4,
+          "stdev": 1.36,
+          "n": 5,
           "ranks": {
             "espn": 10,
             "nfl": 9,
             "cbs": 7,
             "sharpfootball": 10,
-            "yahoo": 12,
             "bleacherreport": 11
           },
           "prev": 7,
@@ -28186,7 +28162,6 @@
             "nfl": -4,
             "cbs": 0,
             "sharpfootball": -2,
-            "yahoo": null,
             "bleacherreport": -3
           },
           "record": "10-5",
@@ -28221,25 +28196,24 @@
           "divergence": 0,
           "market_rank": 10,
           "market_odds": "+3000",
-          "market_probability": 0.02762,
+          "market_probability": 0.02754,
           "market_gap": 0,
           "sos_rank": 9
         },
         "CAR": {
           "rank": 11,
-          "avg": 10.5,
-          "median": 10.5,
+          "avg": 10.6,
+          "median": 11,
           "high": 10,
           "low": 11,
           "spread": 1,
-          "stdev": 0.5,
-          "n": 6,
+          "stdev": 0.49,
+          "n": 5,
           "ranks": {
             "espn": 11,
             "nfl": 10,
             "cbs": 11,
             "sharpfootball": 11,
-            "yahoo": 10,
             "bleacherreport": 10
           },
           "prev": 11,
@@ -28249,7 +28223,6 @@
             "nfl": -1,
             "cbs": 0,
             "sharpfootball": 2,
-            "yahoo": null,
             "bleacherreport": 1
           },
           "record": "9-6",
@@ -28267,42 +28240,41 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 16.73,
-          "sos_remaining": 16,
+          "sos_played": 16.8,
+          "sos_remaining": 17,
           "opponents_remaining": 2,
-          "sos_full": 16.65,
+          "sos_full": 16.82,
           "next_game": {
             "week": 17,
             "label": "Week 17",
             "date": "2027-01-03T18:00Z",
             "opponent": "SEA",
             "home": true,
-            "opponent_rank": 6
+            "opponent_rank": 7
           },
           "outlier": null,
           "record_rank": 11,
           "divergence": 0,
           "market_rank": 11,
-          "market_odds": "+3000",
-          "market_probability": 0.02762,
+          "market_odds": "+3500",
+          "market_probability": 0.02372,
           "market_gap": 0,
           "sos_rank": 16
         },
         "NYG": {
           "rank": 12,
-          "avg": 12.67,
-          "median": 12.0,
-          "high": 11,
+          "avg": 13.0,
+          "median": 12,
+          "high": 12,
           "low": 15,
-          "spread": 4,
-          "stdev": 1.37,
-          "n": 6,
+          "spread": 3,
+          "stdev": 1.26,
+          "n": 5,
           "ranks": {
             "espn": 14,
             "nfl": 12,
             "cbs": 15,
             "sharpfootball": 12,
-            "yahoo": 11,
             "bleacherreport": 12
           },
           "prev": 14,
@@ -28312,7 +28284,6 @@
             "nfl": -2,
             "cbs": 0,
             "sharpfootball": 4,
-            "yahoo": null,
             "bleacherreport": 1
           },
           "record": "8-6-1",
@@ -28331,41 +28302,40 @@
             "detail": "Final"
           },
           "sos_played": 17.53,
-          "sos_remaining": 25.5,
+          "sos_remaining": 25,
           "opponents_remaining": 2,
-          "sos_full": 18.47,
+          "sos_full": 18.41,
           "next_game": {
             "week": 17,
             "label": "Week 17",
             "date": "2027-01-03T18:00Z",
             "opponent": "DAL",
             "home": false,
-            "opponent_rank": 23
+            "opponent_rank": 21
           },
           "outlier": null,
           "record_rank": 13,
           "divergence": 1,
           "market_rank": 13,
           "market_odds": "+6000",
-          "market_probability": 0.01404,
+          "market_probability": 0.014,
           "market_gap": -1,
-          "sos_rank": 30
+          "sos_rank": 29
         },
         "GB": {
           "rank": 13,
-          "avg": 13.33,
-          "median": 13.0,
+          "avg": 13.4,
+          "median": 13,
           "high": 13,
           "low": 15,
           "spread": 2,
-          "stdev": 0.75,
-          "n": 6,
+          "stdev": 0.8,
+          "n": 5,
           "ranks": {
             "espn": 13,
             "nfl": 13,
             "cbs": 13,
             "sharpfootball": 15,
-            "yahoo": 13,
             "bleacherreport": 13
           },
           "prev": 12,
@@ -28375,7 +28345,6 @@
             "nfl": -2,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": -1
           },
           "record": "8-7",
@@ -28393,42 +28362,41 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 14.67,
-          "sos_remaining": 12.5,
+          "sos_played": 14.6,
+          "sos_remaining": 13.5,
           "opponents_remaining": 2,
-          "sos_full": 14.41,
+          "sos_full": 14.47,
           "next_game": {
             "week": 17,
             "label": "Week 17",
             "date": "2027-01-05T01:15Z",
             "opponent": "HOU",
             "home": true,
-            "opponent_rank": 21
+            "opponent_rank": 23
           },
           "outlier": null,
           "record_rank": 15,
           "divergence": 2,
           "market_rank": 17,
           "market_odds": "+25000",
-          "market_probability": 0.00341,
+          "market_probability": 0.0034,
           "market_gap": -4,
-          "sos_rank": 11
+          "sos_rank": 12
         },
         "LAR": {
           "rank": 14,
-          "avg": 13.5,
-          "median": 14.0,
+          "avg": 13.4,
+          "median": 14,
           "high": 12,
           "low": 15,
           "spread": 3,
-          "stdev": 1.12,
-          "n": 6,
+          "stdev": 1.2,
+          "n": 5,
           "ranks": {
             "espn": 12,
             "nfl": 15,
             "cbs": 12,
             "sharpfootball": 14,
-            "yahoo": 14,
             "bleacherreport": 14
           },
           "prev": 13,
@@ -28438,7 +28406,6 @@
             "nfl": 1,
             "cbs": 0,
             "sharpfootball": -3,
-            "yahoo": null,
             "bleacherreport": 0
           },
           "record": "8-7",
@@ -28456,8 +28423,8 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 15.33,
-          "sos_remaining": 14,
+          "sos_played": 15.27,
+          "sos_remaining": 14.5,
           "opponents_remaining": 2,
           "sos_full": 15.18,
           "next_game": {
@@ -28473,25 +28440,24 @@
           "divergence": 0,
           "market_rank": 18,
           "market_odds": "+35000",
-          "market_probability": 0.00244,
+          "market_probability": 0.00243,
           "market_gap": -4,
-          "sos_rank": 13
+          "sos_rank": 14
         },
         "CLE": {
           "rank": 15,
-          "avg": 15.67,
-          "median": 16.0,
+          "avg": 15.6,
+          "median": 16,
           "high": 13,
           "low": 18,
           "spread": 5,
-          "stdev": 1.49,
-          "n": 6,
+          "stdev": 1.62,
+          "n": 5,
           "ranks": {
             "espn": 16,
             "nfl": 18,
             "cbs": 16,
             "sharpfootball": 13,
-            "yahoo": 16,
             "bleacherreport": 15
           },
           "prev": 15,
@@ -28501,7 +28467,6 @@
             "nfl": -6,
             "cbs": 0,
             "sharpfootball": -1,
-            "yahoo": null,
             "bleacherreport": 2
           },
           "record": "8-7",
@@ -28519,42 +28484,41 @@
             "completed": true,
             "detail": "Final/OT"
           },
-          "sos_played": 18.73,
-          "sos_remaining": 19,
+          "sos_played": 18.87,
+          "sos_remaining": 18.5,
           "opponents_remaining": 2,
-          "sos_full": 18.76,
+          "sos_full": 18.82,
           "next_game": {
             "week": 17,
             "label": "Week 17",
             "date": "2027-01-03T18:00Z",
             "opponent": "IND",
             "home": true,
-            "opponent_rank": 29
+            "opponent_rank": 28
           },
           "outlier": null,
           "record_rank": 16,
           "divergence": 1,
           "market_rank": 15,
           "market_odds": "+17500",
-          "market_probability": 0.00487,
+          "market_probability": 0.00485,
           "market_gap": 0,
           "sos_rank": 18
         },
         "NE": {
           "rank": 16,
-          "avg": 16.33,
-          "median": 16.5,
+          "avg": 16.2,
+          "median": 16,
           "high": 14,
           "low": 19,
           "spread": 5,
-          "stdev": 1.6,
-          "n": 6,
+          "stdev": 1.72,
+          "n": 5,
           "ranks": {
             "espn": 15,
             "nfl": 19,
             "cbs": 14,
             "sharpfootball": 16,
-            "yahoo": 17,
             "bleacherreport": 17
           },
           "prev": 16,
@@ -28564,7 +28528,6 @@
             "nfl": -6,
             "cbs": 0,
             "sharpfootball": -2,
-            "yahoo": null,
             "bleacherreport": -2
           },
           "record": "8-7",
@@ -28582,8 +28545,8 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 12.73,
-          "sos_remaining": 19.5,
+          "sos_played": 12.8,
+          "sos_remaining": 19,
           "opponents_remaining": 2,
           "sos_full": 13.53,
           "next_game": {
@@ -28592,32 +28555,31 @@
             "date": "2027-01-04T01:20Z",
             "opponent": "DEN",
             "home": true,
-            "opponent_rank": 7
+            "opponent_rank": 6
           },
           "outlier": null,
           "record_rank": 17,
           "divergence": 1,
           "market_rank": 12,
           "market_odds": "+4000",
-          "market_probability": 0.02089,
+          "market_probability": 0.02082,
           "market_gap": 4,
-          "sos_rank": 20
+          "sos_rank": 19
         },
         "WSH": {
           "rank": 17,
-          "avg": 16.5,
-          "median": 17.0,
+          "avg": 16.8,
+          "median": 17,
           "high": 14,
           "low": 18,
           "spread": 4,
-          "stdev": 1.5,
-          "n": 6,
+          "stdev": 1.47,
+          "n": 5,
           "ranks": {
             "espn": 17,
             "nfl": 14,
             "cbs": 18,
             "sharpfootball": 17,
-            "yahoo": 15,
             "bleacherreport": 18
           },
           "prev": 18,
@@ -28627,7 +28589,6 @@
             "nfl": 6,
             "cbs": 0,
             "sharpfootball": 1,
-            "yahoo": null,
             "bleacherreport": 0
           },
           "record": "7-7-1",
@@ -28645,8 +28606,8 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 18.47,
-          "sos_remaining": 14,
+          "sos_played": 18.6,
+          "sos_remaining": 13,
           "opponents_remaining": 2,
           "sos_full": 17.94,
           "next_game": {
@@ -28662,25 +28623,24 @@
           "divergence": 1,
           "market_rank": 16,
           "market_odds": "+20000",
-          "market_probability": 0.00426,
+          "market_probability": 0.00425,
           "market_gap": 1,
-          "sos_rank": 14
+          "sos_rank": 11
         },
         "PIT": {
           "rank": 18,
           "avg": 19.0,
-          "median": 18.0,
+          "median": 18,
           "high": 16,
           "low": 26,
           "spread": 10,
-          "stdev": 3.27,
-          "n": 6,
+          "stdev": 3.58,
+          "n": 5,
           "ranks": {
             "espn": 18,
             "nfl": 26,
             "cbs": 17,
             "sharpfootball": 18,
-            "yahoo": 19,
             "bleacherreport": 16
           },
           "prev": 17,
@@ -28690,7 +28650,6 @@
             "nfl": -7,
             "cbs": 0,
             "sharpfootball": -1,
-            "yahoo": null,
             "bleacherreport": 0
           },
           "record": "8-6-1",
@@ -28708,17 +28667,17 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 17.47,
-          "sos_remaining": 25.5,
+          "sos_played": 17.6,
+          "sos_remaining": 25,
           "opponents_remaining": 2,
-          "sos_full": 18.41,
+          "sos_full": 18.47,
           "next_game": {
             "week": 17,
             "label": "Week 17",
             "date": "2027-01-03T18:00Z",
             "opponent": "TEN",
             "home": false,
-            "opponent_rank": 27
+            "opponent_rank": 26
           },
           "outlier": {
             "source": "nfl",
@@ -28729,25 +28688,24 @@
           "divergence": -6,
           "market_rank": 14,
           "market_odds": "+15000",
-          "market_probability": 0.00567,
+          "market_probability": 0.00565,
           "market_gap": 4,
-          "sos_rank": 31
+          "sos_rank": 30
         },
         "NYJ": {
           "rank": 19,
-          "avg": 20.17,
-          "median": 20.0,
+          "avg": 19.6,
+          "median": 19,
           "high": 16,
           "low": 23,
           "spread": 7,
-          "stdev": 2.48,
-          "n": 6,
+          "stdev": 2.33,
+          "n": 5,
           "ranks": {
             "espn": 19,
             "nfl": 16,
             "cbs": 21,
             "sharpfootball": 23,
-            "yahoo": 23,
             "bleacherreport": 19
           },
           "prev": 22,
@@ -28757,7 +28715,6 @@
             "nfl": 2,
             "cbs": 0,
             "sharpfootball": 2,
-            "yahoo": null,
             "bleacherreport": 3
           },
           "record": "6-9",
@@ -28775,10 +28732,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 17.07,
+          "sos_played": 16.93,
           "sos_remaining": 6,
           "opponents_remaining": 2,
-          "sos_full": 15.76,
+          "sos_full": 15.65,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -28798,19 +28755,18 @@
         },
         "LV": {
           "rank": 20,
-          "avg": 20.83,
-          "median": 21.5,
+          "avg": 20.8,
+          "median": 22,
           "high": 17,
           "low": 23,
           "spread": 6,
-          "stdev": 1.95,
-          "n": 6,
+          "stdev": 2.14,
+          "n": 5,
           "ranks": {
             "espn": 23,
             "nfl": 17,
             "cbs": 22,
             "sharpfootball": 22,
-            "yahoo": 21,
             "bleacherreport": 20
           },
           "prev": 19,
@@ -28820,7 +28776,6 @@
             "nfl": 0,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": 1
           },
           "record": "6-9",
@@ -28838,10 +28793,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 15.93,
+          "sos_played": 15.8,
           "sos_remaining": 19.5,
           "opponents_remaining": 2,
-          "sos_full": 16.35,
+          "sos_full": 16.24,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -28859,88 +28814,81 @@
           "market_gap": null,
           "sos_rank": 21
         },
-        "HOU": {
+        "DAL": {
           "rank": 21,
-          "avg": 21.83,
-          "median": 21.0,
-          "high": 18,
-          "low": 27,
-          "spread": 9,
-          "stdev": 2.91,
-          "n": 6,
+          "avg": 21.2,
+          "median": 21,
+          "high": 19,
+          "low": 24,
+          "spread": 5,
+          "stdev": 2.04,
+          "n": 5,
           "ranks": {
-            "espn": 20,
-            "nfl": 27,
-            "cbs": 24,
-            "sharpfootball": 21,
-            "yahoo": 18,
-            "bleacherreport": 21
+            "espn": 21,
+            "nfl": 24,
+            "cbs": 19,
+            "sharpfootball": 19,
+            "bleacherreport": 23
           },
-          "prev": 21,
-          "delta": 0,
+          "prev": 20,
+          "delta": -1,
           "source_delta": {
-            "espn": -1,
-            "nfl": -2,
+            "espn": 0,
+            "nfl": 2,
             "cbs": 0,
-            "sharpfootball": -1,
-            "yahoo": null,
-            "bleacherreport": -2
+            "sharpfootball": 0,
+            "bleacherreport": -3
           },
-          "record": "6-9",
-          "differential": 32,
+          "record": "5-10",
+          "differential": -15,
           "last_game": {
             "week": 16,
             "label": "Week 16",
             "season_type": "regular",
-            "date": "2026-12-25T01:15Z",
-            "opponent": "PHI",
-            "home": false,
-            "points_for": 17,
-            "points_against": 13,
-            "result": "W",
+            "date": "2026-12-28T01:20Z",
+            "opponent": "JAX",
+            "home": true,
+            "points_for": 24,
+            "points_against": 30,
+            "result": "L",
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 18.2,
-          "sos_remaining": 20,
+          "sos_played": 18.73,
+          "sos_remaining": 14.5,
           "opponents_remaining": 2,
-          "sos_full": 18.41,
+          "sos_full": 18.24,
           "next_game": {
             "week": 17,
             "label": "Week 17",
-            "date": "2027-01-05T01:15Z",
-            "opponent": "GB",
-            "home": false,
-            "opponent_rank": 13
+            "date": "2027-01-03T18:00Z",
+            "opponent": "NYG",
+            "home": true,
+            "opponent_rank": 12
           },
-          "outlier": {
-            "source": "nfl",
-            "rank": 27,
-            "gap": -6
-          },
-          "record_rank": 19,
-          "divergence": -2,
+          "outlier": null,
+          "record_rank": 24,
+          "divergence": 3,
           "market_rank": null,
           "market_odds": null,
           "market_probability": null,
           "market_gap": null,
-          "sos_rank": 24
+          "sos_rank": 15
         },
         "TB": {
           "rank": 22,
-          "avg": 21.83,
-          "median": 22.0,
+          "avg": 22.2,
+          "median": 22,
           "high": 20,
           "low": 25,
           "spread": 5,
-          "stdev": 1.67,
-          "n": 6,
+          "stdev": 1.6,
+          "n": 5,
           "ranks": {
             "espn": 22,
             "nfl": 22,
             "cbs": 20,
             "sharpfootball": 25,
-            "yahoo": 20,
             "bleacherreport": 22
           },
           "prev": 23,
@@ -28950,7 +28898,6 @@
             "nfl": 2,
             "cbs": 0,
             "sharpfootball": -1,
-            "yahoo": null,
             "bleacherreport": 1
           },
           "record": "6-9",
@@ -28989,88 +28936,81 @@
           "market_gap": null,
           "sos_rank": 22
         },
-        "DAL": {
+        "HOU": {
           "rank": 23,
-          "avg": 22.5,
-          "median": 22.0,
-          "high": 19,
-          "low": 29,
-          "spread": 10,
-          "stdev": 3.45,
-          "n": 6,
+          "avg": 22.6,
+          "median": 21,
+          "high": 20,
+          "low": 27,
+          "spread": 7,
+          "stdev": 2.58,
+          "n": 5,
           "ranks": {
-            "espn": 21,
-            "nfl": 24,
-            "cbs": 19,
-            "sharpfootball": 19,
-            "yahoo": 29,
-            "bleacherreport": 23
+            "espn": 20,
+            "nfl": 27,
+            "cbs": 24,
+            "sharpfootball": 21,
+            "bleacherreport": 21
           },
-          "prev": 20,
-          "delta": -3,
+          "prev": 21,
+          "delta": -2,
           "source_delta": {
-            "espn": 0,
-            "nfl": 2,
+            "espn": -1,
+            "nfl": -2,
             "cbs": 0,
-            "sharpfootball": 0,
-            "yahoo": null,
-            "bleacherreport": -3
+            "sharpfootball": -1,
+            "bleacherreport": -2
           },
-          "record": "5-10",
-          "differential": -15,
+          "record": "6-9",
+          "differential": 32,
           "last_game": {
             "week": 16,
             "label": "Week 16",
             "season_type": "regular",
-            "date": "2026-12-28T01:20Z",
-            "opponent": "JAX",
-            "home": true,
-            "points_for": 24,
-            "points_against": 30,
-            "result": "L",
+            "date": "2026-12-25T01:15Z",
+            "opponent": "PHI",
+            "home": false,
+            "points_for": 17,
+            "points_against": 13,
+            "result": "W",
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 18.53,
-          "sos_remaining": 14.5,
+          "sos_played": 17.93,
+          "sos_remaining": 19.5,
           "opponents_remaining": 2,
-          "sos_full": 18.06,
+          "sos_full": 18.12,
           "next_game": {
             "week": 17,
             "label": "Week 17",
-            "date": "2027-01-03T18:00Z",
-            "opponent": "NYG",
-            "home": true,
-            "opponent_rank": 12
+            "date": "2027-01-05T01:15Z",
+            "opponent": "GB",
+            "home": false,
+            "opponent_rank": 13
           },
-          "outlier": {
-            "source": "yahoo",
-            "rank": 29,
-            "gap": -6
-          },
-          "record_rank": 24,
-          "divergence": 1,
+          "outlier": null,
+          "record_rank": 19,
+          "divergence": -4,
           "market_rank": null,
           "market_odds": null,
           "market_probability": null,
           "market_gap": null,
-          "sos_rank": 15
+          "sos_rank": 23
         },
         "BAL": {
           "rank": 24,
-          "avg": 23.67,
-          "median": 24.0,
+          "avg": 23.2,
+          "median": 24,
           "high": 20,
-          "low": 26,
-          "spread": 6,
-          "stdev": 1.89,
-          "n": 6,
+          "low": 25,
+          "spread": 5,
+          "stdev": 1.72,
+          "n": 5,
           "ranks": {
             "espn": 24,
             "nfl": 23,
             "cbs": 25,
             "sharpfootball": 20,
-            "yahoo": 26,
             "bleacherreport": 24
           },
           "prev": 24,
@@ -29080,7 +29020,6 @@
             "nfl": 6,
             "cbs": 0,
             "sharpfootball": 1,
-            "yahoo": null,
             "bleacherreport": 0
           },
           "record": "5-9-1",
@@ -29098,10 +29037,10 @@
             "completed": true,
             "detail": "Final/OT"
           },
-          "sos_played": 18.53,
+          "sos_played": 18.47,
           "sos_remaining": 13.5,
           "opponents_remaining": 2,
-          "sos_full": 17.94,
+          "sos_full": 17.88,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -29117,23 +29056,22 @@
           "market_odds": null,
           "market_probability": null,
           "market_gap": null,
-          "sos_rank": 12
+          "sos_rank": 13
         },
         "NO": {
           "rank": 25,
-          "avg": 24.67,
-          "median": 25.0,
+          "avg": 24.0,
+          "median": 25,
           "high": 20,
-          "low": 28,
-          "spread": 8,
-          "stdev": 2.43,
-          "n": 6,
+          "low": 26,
+          "spread": 6,
+          "stdev": 2.1,
+          "n": 5,
           "ranks": {
             "espn": 25,
             "nfl": 20,
             "cbs": 26,
             "sharpfootball": 24,
-            "yahoo": 28,
             "bleacherreport": 25
           },
           "prev": 26,
@@ -29143,7 +29081,6 @@
             "nfl": 2,
             "cbs": 0,
             "sharpfootball": -1,
-            "yahoo": null,
             "bleacherreport": 3
           },
           "record": "5-10",
@@ -29161,17 +29098,17 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 15.27,
-          "sos_remaining": 24,
+          "sos_played": 15.33,
+          "sos_remaining": 24.5,
           "opponents_remaining": 2,
-          "sos_full": 16.29,
+          "sos_full": 16.41,
           "next_game": {
             "week": 17,
             "label": "Week 17",
             "date": "2027-01-03T18:00Z",
             "opponent": "ATL",
             "home": false,
-            "opponent_rank": 26
+            "opponent_rank": 27
           },
           "outlier": null,
           "record_rank": 25,
@@ -29182,31 +29119,90 @@
           "market_gap": null,
           "sos_rank": 27
         },
-        "ATL": {
+        "TEN": {
           "rank": 26,
-          "avg": 26.0,
-          "median": 26.0,
-          "high": 22,
+          "avg": 26.6,
+          "median": 28,
+          "high": 21,
+          "low": 29,
+          "spread": 8,
+          "stdev": 2.87,
+          "n": 5,
+          "ranks": {
+            "espn": 28,
+            "nfl": 21,
+            "cbs": 29,
+            "sharpfootball": 27,
+            "bleacherreport": 28
+          },
+          "prev": 27,
+          "delta": 1,
+          "source_delta": {
+            "espn": 2,
+            "nfl": 0,
+            "cbs": 0,
+            "sharpfootball": 0,
+            "bleacherreport": -1
+          },
+          "record": "3-12",
+          "differential": -110,
+          "last_game": {
+            "week": 16,
+            "label": "Week 16",
+            "season_type": "regular",
+            "date": "2026-12-27T21:05Z",
+            "opponent": "LV",
+            "home": false,
+            "points_for": 10,
+            "points_against": 16,
+            "result": "L",
+            "completed": true,
+            "detail": "Final"
+          },
+          "sos_played": 17.27,
+          "sos_remaining": 20.5,
+          "opponents_remaining": 2,
+          "sos_full": 17.65,
+          "next_game": {
+            "week": 17,
+            "label": "Week 17",
+            "date": "2027-01-03T18:00Z",
+            "opponent": "PIT",
+            "home": true,
+            "opponent_rank": 18
+          },
+          "outlier": null,
+          "record_rank": 30,
+          "divergence": 4,
+          "market_rank": null,
+          "market_odds": null,
+          "market_probability": null,
+          "market_gap": null,
+          "sos_rank": 24
+        },
+        "ATL": {
+          "rank": 27,
+          "avg": 26.8,
+          "median": 26,
+          "high": 23,
           "low": 31,
-          "spread": 9,
-          "stdev": 3.0,
-          "n": 6,
+          "spread": 8,
+          "stdev": 2.64,
+          "n": 5,
           "ranks": {
             "espn": 26,
             "nfl": 31,
             "cbs": 23,
             "sharpfootball": 28,
-            "yahoo": 22,
             "bleacherreport": 26
           },
           "prev": 25,
-          "delta": -1,
+          "delta": -2,
           "source_delta": {
             "espn": -1,
             "nfl": -4,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": -1
           },
           "record": "4-11",
@@ -29238,168 +29234,36 @@
           },
           "outlier": null,
           "record_rank": 27,
-          "divergence": 1,
+          "divergence": 0,
           "market_rank": null,
           "market_odds": null,
           "market_probability": null,
           "market_gap": null,
           "sos_rank": 17
         },
-        "TEN": {
-          "rank": 27,
-          "avg": 27.17,
-          "median": 28.0,
-          "high": 21,
-          "low": 30,
-          "spread": 9,
-          "stdev": 2.91,
-          "n": 6,
-          "ranks": {
-            "espn": 28,
-            "nfl": 21,
-            "cbs": 29,
-            "sharpfootball": 27,
-            "yahoo": 30,
-            "bleacherreport": 28
-          },
-          "prev": 27,
-          "delta": 0,
-          "source_delta": {
-            "espn": 2,
-            "nfl": 0,
-            "cbs": 0,
-            "sharpfootball": 0,
-            "yahoo": null,
-            "bleacherreport": -1
-          },
-          "record": "3-12",
-          "differential": -110,
-          "last_game": {
-            "week": 16,
-            "label": "Week 16",
-            "season_type": "regular",
-            "date": "2026-12-27T21:05Z",
-            "opponent": "LV",
-            "home": false,
-            "points_for": 10,
-            "points_against": 16,
-            "result": "L",
-            "completed": true,
-            "detail": "Final"
-          },
-          "sos_played": 17.33,
-          "sos_remaining": 19.5,
-          "opponents_remaining": 2,
-          "sos_full": 17.59,
-          "next_game": {
-            "week": 17,
-            "label": "Week 17",
-            "date": "2027-01-03T18:00Z",
-            "opponent": "PIT",
-            "home": true,
-            "opponent_rank": 18
-          },
-          "outlier": {
-            "source": "nfl",
-            "rank": 21,
-            "gap": 6
-          },
-          "record_rank": 30,
-          "divergence": 3,
-          "market_rank": null,
-          "market_odds": null,
-          "market_probability": null,
-          "market_gap": null,
-          "sos_rank": 23
-        },
-        "PHI": {
-          "rank": 28,
-          "avg": 27.83,
-          "median": 28.0,
-          "high": 25,
-          "low": 30,
-          "spread": 5,
-          "stdev": 1.57,
-          "n": 6,
-          "ranks": {
-            "espn": 27,
-            "nfl": 28,
-            "cbs": 28,
-            "sharpfootball": 30,
-            "yahoo": 25,
-            "bleacherreport": 29
-          },
-          "prev": 29,
-          "delta": 1,
-          "source_delta": {
-            "espn": -3,
-            "nfl": 0,
-            "cbs": 0,
-            "sharpfootball": 1,
-            "yahoo": null,
-            "bleacherreport": -3
-          },
-          "record": "4-11",
-          "differential": -109,
-          "last_game": {
-            "week": 16,
-            "label": "Week 16",
-            "season_type": "regular",
-            "date": "2026-12-25T01:15Z",
-            "opponent": "HOU",
-            "home": true,
-            "points_for": 13,
-            "points_against": 17,
-            "result": "L",
-            "completed": true,
-            "detail": "Final"
-          },
-          "sos_played": 17.13,
-          "sos_remaining": 6.5,
-          "opponents_remaining": 2,
-          "sos_full": 15.88,
-          "next_game": {
-            "week": 17,
-            "label": "Week 17",
-            "date": "2027-01-03T21:25Z",
-            "opponent": "SF",
-            "home": false,
-            "opponent_rank": 1
-          },
-          "outlier": null,
-          "record_rank": 28,
-          "divergence": 0,
-          "market_rank": null,
-          "market_odds": null,
-          "market_probability": null,
-          "market_gap": null,
-          "sos_rank": 2
-        },
         "IND": {
-          "rank": 29,
-          "avg": 28.0,
-          "median": 28.0,
+          "rank": 28,
+          "avg": 28.2,
+          "median": 29,
           "high": 25,
           "low": 30,
           "spread": 5,
-          "stdev": 1.83,
-          "n": 6,
+          "stdev": 1.94,
+          "n": 5,
           "ranks": {
             "espn": 30,
             "nfl": 25,
             "cbs": 27,
             "sharpfootball": 29,
-            "yahoo": 27,
             "bleacherreport": 30
           },
           "prev": 28,
-          "delta": -1,
+          "delta": 0,
           "source_delta": {
             "espn": -2,
             "nfl": -2,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": -1
           },
           "record": "4-11",
@@ -29417,10 +29281,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 18.8,
+          "sos_played": 18.87,
           "sos_remaining": 10,
           "opponents_remaining": 2,
-          "sos_full": 17.76,
+          "sos_full": 17.82,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -29431,28 +29295,88 @@
           },
           "outlier": null,
           "record_rank": 26,
-          "divergence": -3,
+          "divergence": -2,
           "market_rank": null,
           "market_odds": null,
           "market_probability": null,
           "market_gap": null,
           "sos_rank": 7
         },
+        "PHI": {
+          "rank": 29,
+          "avg": 28.4,
+          "median": 28,
+          "high": 27,
+          "low": 30,
+          "spread": 3,
+          "stdev": 1.02,
+          "n": 5,
+          "ranks": {
+            "espn": 27,
+            "nfl": 28,
+            "cbs": 28,
+            "sharpfootball": 30,
+            "bleacherreport": 29
+          },
+          "prev": 29,
+          "delta": 0,
+          "source_delta": {
+            "espn": -3,
+            "nfl": 0,
+            "cbs": 0,
+            "sharpfootball": 1,
+            "bleacherreport": -3
+          },
+          "record": "4-11",
+          "differential": -109,
+          "last_game": {
+            "week": 16,
+            "label": "Week 16",
+            "season_type": "regular",
+            "date": "2026-12-25T01:15Z",
+            "opponent": "HOU",
+            "home": true,
+            "points_for": 13,
+            "points_against": 17,
+            "result": "L",
+            "completed": true,
+            "detail": "Final"
+          },
+          "sos_played": 16.93,
+          "sos_remaining": 6.5,
+          "opponents_remaining": 2,
+          "sos_full": 15.71,
+          "next_game": {
+            "week": 17,
+            "label": "Week 17",
+            "date": "2027-01-03T21:25Z",
+            "opponent": "SF",
+            "home": false,
+            "opponent_rank": 1
+          },
+          "outlier": null,
+          "record_rank": 28,
+          "divergence": -1,
+          "market_rank": null,
+          "market_odds": null,
+          "market_probability": null,
+          "market_gap": null,
+          "sos_rank": 2
+        },
         "LAC": {
           "rank": 30,
-          "avg": 29.17,
-          "median": 30.0,
+          "avg": 28.8,
+          "median": 29,
           "high": 26,
           "low": 31,
           "spread": 5,
-          "stdev": 2.03,
-          "n": 6,
+          "stdev": 2.04,
+          "n": 5,
           "ranks": {
             "espn": 31,
             "nfl": 29,
             "cbs": 31,
             "sharpfootball": 26,
-            "yahoo": 31,
             "bleacherreport": 27
           },
           "prev": 31,
@@ -29462,7 +29386,6 @@
             "nfl": 1,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": 4
           },
           "record": "3-12",
@@ -29480,10 +29403,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 16.2,
-          "sos_remaining": 7.5,
+          "sos_played": 16.33,
+          "sos_remaining": 7,
           "opponents_remaining": 2,
-          "sos_full": 15.18,
+          "sos_full": 15.24,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -29503,19 +29426,18 @@
         },
         "ARI": {
           "rank": 31,
-          "avg": 29.5,
-          "median": 30.5,
-          "high": 24,
+          "avg": 30.6,
+          "median": 31,
+          "high": 29,
           "low": 32,
-          "spread": 8,
-          "stdev": 2.63,
-          "n": 6,
+          "spread": 3,
+          "stdev": 1.02,
+          "n": 5,
           "ranks": {
             "espn": 29,
             "nfl": 32,
             "cbs": 30,
             "sharpfootball": 31,
-            "yahoo": 24,
             "bleacherreport": 31
           },
           "prev": 30,
@@ -29525,7 +29447,6 @@
             "nfl": 0,
             "cbs": 0,
             "sharpfootball": -1,
-            "yahoo": null,
             "bleacherreport": -1
           },
           "record": "4-11",
@@ -29555,11 +29476,7 @@
             "home": true,
             "opponent_rank": 20
           },
-          "outlier": {
-            "source": "yahoo",
-            "rank": 24,
-            "gap": 7
-          },
+          "outlier": null,
           "record_rank": 29,
           "divergence": -2,
           "market_rank": null,
@@ -29570,19 +29487,18 @@
         },
         "MIA": {
           "rank": 32,
-          "avg": 31.67,
-          "median": 32.0,
+          "avg": 31.6,
+          "median": 32,
           "high": 30,
           "low": 32,
           "spread": 2,
-          "stdev": 0.75,
-          "n": 6,
+          "stdev": 0.8,
+          "n": 5,
           "ranks": {
             "espn": 32,
             "nfl": 30,
             "cbs": 32,
             "sharpfootball": 32,
-            "yahoo": 32,
             "bleacherreport": 32
           },
           "prev": 32,
@@ -29592,7 +29508,6 @@
             "nfl": 1,
             "cbs": 0,
             "sharpfootball": 0,
-            "yahoo": null,
             "bleacherreport": 0
           },
           "record": "1-14",
@@ -29610,10 +29525,10 @@
             "completed": true,
             "detail": "Final"
           },
-          "sos_played": 12.67,
+          "sos_played": 12.53,
           "sos_remaining": 9,
           "opponents_remaining": 2,
-          "sos_full": 12.24,
+          "sos_full": 12.12,
           "next_game": {
             "week": 17,
             "label": "Week 17",
@@ -29640,34 +29555,6 @@
             "rank": 26,
             "consensus": 18,
             "gap": -8
-          },
-          {
-            "team": "ARI",
-            "source": "yahoo",
-            "rank": 24,
-            "consensus": 31,
-            "gap": 7
-          },
-          {
-            "team": "HOU",
-            "source": "nfl",
-            "rank": 27,
-            "consensus": 21,
-            "gap": -6
-          },
-          {
-            "team": "DAL",
-            "source": "yahoo",
-            "rank": 29,
-            "consensus": 23,
-            "gap": -6
-          },
-          {
-            "team": "TEN",
-            "source": "nfl",
-            "rank": 21,
-            "consensus": 27,
-            "gap": 6
           }
         ],
         "divergent": [
@@ -37154,111 +37041,111 @@
     "provider": "DraftKings",
     "teams": {
       "SF": {
-        "american": "+260",
-        "raw_probability": 0.27778,
-        "probability": 0.23787,
+        "american": "+250",
+        "raw_probability": 0.28571,
+        "probability": 0.24394,
         "market_rank": 1
       },
       "BUF": {
         "american": "+400",
         "raw_probability": 0.2,
-        "probability": 0.17126,
+        "probability": 0.17076,
         "market_rank": 2
       },
       "JAX": {
         "american": "+800",
         "raw_probability": 0.11111,
-        "probability": 0.09515,
+        "probability": 0.09487,
         "market_rank": 3
       },
       "CHI": {
         "american": "+830",
         "raw_probability": 0.10753,
-        "probability": 0.09208,
+        "probability": 0.09181,
         "market_rank": 4
       },
       "KC": {
         "american": "+1050",
         "raw_probability": 0.08696,
-        "probability": 0.07446,
+        "probability": 0.07424,
         "market_rank": 5
       },
       "SEA": {
         "american": "+1150",
         "raw_probability": 0.08,
-        "probability": 0.06851,
+        "probability": 0.0683,
         "market_rank": 6
       },
       "CIN": {
         "american": "+1500",
         "raw_probability": 0.0625,
-        "probability": 0.05352,
+        "probability": 0.05336,
         "market_rank": 7
       },
       "DET": {
         "american": "+1500",
         "raw_probability": 0.0625,
-        "probability": 0.05352,
+        "probability": 0.05336,
         "market_rank": 8
       },
       "DEN": {
         "american": "+1900",
         "raw_probability": 0.05,
-        "probability": 0.04282,
+        "probability": 0.04269,
         "market_rank": 9
       },
       "MIN": {
         "american": "+3000",
         "raw_probability": 0.03226,
-        "probability": 0.02762,
+        "probability": 0.02754,
         "market_rank": 10
       },
       "CAR": {
-        "american": "+3000",
-        "raw_probability": 0.03226,
-        "probability": 0.02762,
+        "american": "+3500",
+        "raw_probability": 0.02778,
+        "probability": 0.02372,
         "market_rank": 11
       },
       "NE": {
         "american": "+4000",
         "raw_probability": 0.02439,
-        "probability": 0.02089,
+        "probability": 0.02082,
         "market_rank": 12
       },
       "NYG": {
         "american": "+6000",
         "raw_probability": 0.01639,
-        "probability": 0.01404,
+        "probability": 0.014,
         "market_rank": 13
       },
       "PIT": {
         "american": "+15000",
         "raw_probability": 0.00662,
-        "probability": 0.00567,
+        "probability": 0.00565,
         "market_rank": 14
       },
       "CLE": {
         "american": "+17500",
         "raw_probability": 0.00568,
-        "probability": 0.00487,
+        "probability": 0.00485,
         "market_rank": 15
       },
       "WSH": {
         "american": "+20000",
         "raw_probability": 0.00498,
-        "probability": 0.00426,
+        "probability": 0.00425,
         "market_rank": 16
       },
       "GB": {
         "american": "+25000",
         "raw_probability": 0.00398,
-        "probability": 0.00341,
+        "probability": 0.0034,
         "market_rank": 17
       },
       "LAR": {
         "american": "+35000",
         "raw_probability": 0.00285,
-        "probability": 0.00244,
+        "probability": 0.00243,
         "market_rank": 18
       }
     }
@@ -37624,55 +37511,6 @@
         "place": 4
       },
       {
-        "id": "yahoo",
-        "name": "Yahoo Sports",
-        "weeks": 6,
-        "mae": 3.854,
-        "spearman": 0.8182,
-        "early_mae": 6.812,
-        "best_week": {
-          "week": 17,
-          "mae": 1.75
-        },
-        "worst_week": {
-          "week": 1,
-          "mae": 7.75
-        },
-        "by_week": [
-          {
-            "week": 1,
-            "mae": 7.75,
-            "spearman": 0.4578
-          },
-          {
-            "week": 3,
-            "mae": 5.875,
-            "spearman": 0.6745
-          },
-          {
-            "week": 11,
-            "mae": 2.812,
-            "spearman": 0.9282
-          },
-          {
-            "week": 13,
-            "mae": 2.562,
-            "spearman": 0.9432
-          },
-          {
-            "week": 14,
-            "mae": 2.375,
-            "spearman": 0.9413
-          },
-          {
-            "week": 17,
-            "mae": 1.75,
-            "spearman": 0.9641
-          }
-        ],
-        "place": 5
-      },
-      {
         "id": "nfl",
         "name": "NFL.com",
         "weeks": 14,
@@ -37759,6 +37597,50 @@
             "spearman": 0.9062
           }
         ],
+        "place": 5
+      },
+      {
+        "id": "yahoo",
+        "name": "Yahoo Sports",
+        "weeks": 5,
+        "mae": 4.275,
+        "spearman": 0.789,
+        "early_mae": 6.812,
+        "best_week": {
+          "week": 14,
+          "mae": 2.375
+        },
+        "worst_week": {
+          "week": 1,
+          "mae": 7.75
+        },
+        "by_week": [
+          {
+            "week": 1,
+            "mae": 7.75,
+            "spearman": 0.4578
+          },
+          {
+            "week": 3,
+            "mae": 5.875,
+            "spearman": 0.6745
+          },
+          {
+            "week": 11,
+            "mae": 2.812,
+            "spearman": 0.9282
+          },
+          {
+            "week": 13,
+            "mae": 2.562,
+            "spearman": 0.9432
+          },
+          {
+            "week": 14,
+            "mae": 2.375,
+            "spearman": 0.9413
+          }
+        ],
         "place": 6
       }
     ],
@@ -37766,12 +37648,12 @@
       "id": "consensus",
       "name": "Superpower consensus",
       "weeks": 14,
-      "mae": 3.246,
-      "spearman": 0.8557,
+      "mae": 3.25,
+      "spearman": 0.8554,
       "early_mae": 6.375,
       "best_week": {
         "week": 17,
-        "mae": 1.062
+        "mae": 1.125
       },
       "worst_week": {
         "week": 1,
@@ -37845,13 +37727,13 @@
         },
         {
           "week": 17,
-          "mae": 1.062,
-          "spearman": 0.9839
+          "mae": 1.125,
+          "spearman": 0.9802
         }
       ]
     },
     "summary": {
-      "consensus_mae": 3.246,
+      "consensus_mae": 3.25,
       "outlets_that_beat_it": [],
       "outlets_scored": 6
     }

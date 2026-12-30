@@ -16,26 +16,25 @@ Page to link:    https://superpowerrankings.com/2026/week-17/
 **Body**
 
 I average every major NFL power ranking into one consensus board —
-ESPN, NFL.com, CBS Sports, Sharp Football Analysis, Yahoo Sports, Bleacher Report this week. Full table with each outlet's rank for all 32:
+ESPN, NFL.com, CBS Sports, Sharp Football Analysis, Bleacher Report this week. Full table with each outlet's rank for all 32:
 https://superpowerrankings.com/2026/week-17/
 
 Top 10:
 
-1. San Francisco 49ers — 1.50
-2. Buffalo Bills — 1.83
-3. Chicago Bears — 3.33
-4. Detroit Lions — 3.67
-5. Jacksonville Jaguars — 6.17 (▲1)
-6. Seattle Seahawks — 6.33 (▲2)
-7. Denver Broncos — 6.50 (▼2)
-8. Kansas City Chiefs — 7.50 (▲2)
+1. San Francisco 49ers — 1.60
+2. Buffalo Bills — 1.60
+3. Chicago Bears — 3.20
+4. Detroit Lions — 4.00
+5. Jacksonville Jaguars — 6.20 (▲1)
+6. Denver Broncos — 6.20 (▼1)
+7. Seattle Seahawks — 6.60 (▲1)
+8. Kansas City Chiefs — 7.60 (▲2)
 9. Cincinnati Bengals — 9.00
-10. Minnesota Vikings — 9.83 (▼3)
+10. Minnesota Vikings — 9.40 (▼3)
 
 What stood out:
 
 - **Pittsburgh Steelers** — NFL.com has them at #26, 8 spots lower than the consensus #18.
-- **Arizona Cardinals** — Yahoo Sports has them at #24, 7 spots higher than the consensus #31.
 - **Pittsburgh Steelers** (8-6-1) sit #18 but rank #12 on results — 6 spots behind what they have earned.
 
 The whole archive is free JSON if anyone wants to play with it: https://superpowerrankings.com/api/
@@ -44,7 +43,7 @@ The whole archive is free JSON if anyone wants to play with it: https://superpow
 
 ## X / Bluesky
 
-2026 Week 17 NFL power rankings — 6 outlets averaged into one board.
+2026 Week 17 NFL power rankings — 5 outlets averaged into one board.
 
 Pittsburgh Steelers — NFL.com has them at #26, 8 spots lower than the consensus #18.
 
@@ -54,7 +53,7 @@ Full 32: https://superpowerrankings.com/2026/week-17/
 
 ## One-line version, for a group chat
 
-2026 Week 17 consensus rankings, 6 outlets averaged: https://superpowerrankings.com/2026/week-17/
+2026 Week 17 consensus rankings, 5 outlets averaged: https://superpowerrankings.com/2026/week-17/
 
 ---
 
